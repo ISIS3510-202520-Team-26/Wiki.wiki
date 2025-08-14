@@ -2,7 +2,7 @@
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
 # Interview 1
-*Author: xxxxxxxxxxxx*
+*Author: Carlos Casadiego*
 
 ## Interview Structure
 
