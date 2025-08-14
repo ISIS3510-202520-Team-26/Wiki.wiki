@@ -38,7 +38,7 @@ Second-hand technology marketplace: exploring user experiences, trust factors, a
 
 
 ## Full Interview
-[Original and translated transcript interview](assets/audio/interviewsecondhandtech.ogg)
+[Original interview](assets/audio/interviewsecondhandtech.ogg)
 
 ## Situations
 
