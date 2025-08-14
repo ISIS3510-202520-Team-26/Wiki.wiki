@@ -1,5 +1,5 @@
-# Team 41
-Welcome to the Team 41 wiki! Here you will find all the documentation on our project.
+# Team 26
+Welcome to the Team 26 wiki! Here you will find all the documentation on our project.
 
 ***Explore using the side menu***
 
