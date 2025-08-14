@@ -7,9 +7,35 @@ Second-hand technology marketplace: exploring user experiences, trust factors, a
 ## Interview Structure
 
 * ***Before we begin, do you consent to your voice being recorded for this interview? It would be used solely for academic purposes related to the Mobile App Development class.***
-  * <ins>Purpose:</ins> Getting a record of consent from the interviewee since without it it would be wrong to record the interview.
+  * <ins>Purpose:</ins> Get explicit consent to ensure ethical recording.
+
 * ***Tell me about the last time you bought or sold second-hand tech. What did you do?***
-  * <ins>Purpose:</ins> Understand the participant's real-world experience in the second-hand tech marketplace.
+  * <ins>Purpose:</ins> Identify a specific experience to analyze user behavior in context.
+
+* ***How did you feel during the process?***
+  * <ins>Purpose:</ins> Capture emotions that influence trust and satisfaction.
+
+* ***How did you check that the product was in good condition?***
+  * <ins>Purpose:</ins> Understand the verification methods used by the user.
+
+* ***Why did you choose to buy second-hand instead of new?***
+  * <ins>Purpose:</ins> Explore motivations and value perceptions.
+
+* ***Why did you pick that store/platform/method?***
+  * <ins>Purpose:</ins> Understand decision-making criteria for selecting a seller or service.
+
+* ***Who else was involved in the process?***
+  * <ins>Purpose:</ins> Identify additional stakeholders and their roles.
+
+* ***Who do you trust most when making these transactions?***
+  * <ins>Purpose:</ins> Explore sources of trust and decision influence.
+
+* ***What is the biggest problem you’ve faced when buying or selling second-hand tech?***
+  * <ins>Purpose:</ins> Identify pain points that could inspire solutions.
+
+* ***What would make the process safer or easier for you?***
+  * <ins>Purpose:</ins> Gather improvement ideas directly from the user.
+
 
 ## Full Interview
 [Original and translated transcript interview]()
