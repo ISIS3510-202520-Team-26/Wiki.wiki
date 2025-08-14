@@ -2,7 +2,7 @@
 We selected **three** topics that piqued our interest.
 
 * [Gastronomic App](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Food-Waste-Problem) - Interviews by **xxxxxxxx** and **xxxxxxxxxxx**
-* [Second Hand Technology Marketplace](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Technology-Waste-Problem) - Interviews by **xxxxxxxxx** and **xxxxxxxx**
+* [Second Hand Technology Marketplace](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Technology-Waste-Problem) - Interviews by **Carlos Casadiego** and **Luis Montalvo**
 * [Freelance Platform](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Work-Problem) - Interviews by **xxxxxxxxxx** and **xxxxxxxxx**
 * [Parking App](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Parking-Problem) - Interviews by **Juan Andres Eslava**
 
