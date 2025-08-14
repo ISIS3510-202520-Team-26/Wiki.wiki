@@ -1,0 +1,5 @@
+# Team 26 
+* [Home](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki)
+
+## Sprint 1
+* [MS2 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/S1_MS2)
