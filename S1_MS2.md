@@ -20,7 +20,7 @@ We selected **three** topics that piqued our interest.
 
 # Brainstorming Process
 
-
+![Brainstorming](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Brainstorm_Mobile.png)
 
 In the brainstorming session the group had a meeting in which for 3 minutes any member of the group could give an idea to implement in the solution. These for the 3 problems we have selected. During the session we summarize the ideas in Post in Miro and then we classify them. The color convention is as follows:
 * Blue: Rational and simple to implement ideas.
