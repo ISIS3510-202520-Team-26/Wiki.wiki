@@ -30,4 +30,4 @@ In the brainstorming session the group had a meeting in which for 3 minutes any 
 
 # Solution Prototype (Blueprint)
 
-Solution blueprint can be found [here.]()
+Solution blueprint can be found [here.](https://www.figma.com/proto/HpyWitzITLf4TjqiwucnkZ/Tech-MarketPlace?node-id=3-785&p=f&t=8FQrnhuGgJkaRuHk-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
