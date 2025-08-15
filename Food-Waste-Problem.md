@@ -2,14 +2,12 @@
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
 # Interview 1
-*Author: xxxxxxxxxxxx*
+*Author: Sebastián Umaña Peinado*
 
 ## Interview Structure
 
 * ***Before we begin, do you consent to your voice being recorded for this interview? It would be used solely for academic purposes related to the Mobile App Development class.***
   * <ins>Purpose:</ins> Getting a record of consent from the interviewee since without it it would be wrong to record the interview.
-* ***xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx***
-  * <ins>Purpose:</ins> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
 * ***To start, please introduce yourself and describe your connection to the university (role, typical schedule).***
 
