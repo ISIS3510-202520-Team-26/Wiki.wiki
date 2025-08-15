@@ -9,10 +9,6 @@ There are many food spots around campus, but no single, trusted place to see and
 * ***Before we begin, do you consent to your voice being recorded for this interview? It would be used solely for academic purposes related to the Mobile App Development class.***
   * <ins>Purpose:</ins> Getting a record of consent from the interviewee since without it it would be wrong to record the interview.
 
-* ***To start, please introduce yourself and describe your connection to the university (role, typical schedule).***
-
-  * <ins>Purpose:</ins> Establish participant context and time constraints that affect dining.
-
 * ***Tell me about the last time you chose where to eat near campus me through it step by step.***
 
   * <ins>Purpose:</ins> Capture real behavior and sequence (WHAT/HOW).
