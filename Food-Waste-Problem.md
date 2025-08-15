@@ -21,7 +21,7 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
   * <ins>Purpose:</ins> Establish participant context and time constraints that affect dining.
 
-* ***Tell me about the last time you chose where to eat near campus—walk me through it step by step.***
+* ***Tell me about the last time you chose where to eat near campus me through it step by step.***
 
   * <ins>Purpose:</ins> Capture real behavior and sequence (WHAT/HOW).
 
