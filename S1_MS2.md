@@ -9,7 +9,9 @@ We selected **three** topics that piqued our interest.
 *Details and interviews can be found by clicking on each problem*
 
 ## Interviews Summary
-
+|Resource                        | Link|
+|---------------------------------|--------|
+| Parking App Interview Summary | [Audio Summary of the interview]() |
 
 # Journey Maps
 ## Journey Map 1
