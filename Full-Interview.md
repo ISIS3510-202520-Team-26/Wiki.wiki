@@ -143,3 +143,4 @@ The interviewee highlights the convenience and ease of purchasing on marketplace
 
 
 # Audio of the interview
+[Audio of the interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/interview_audios/Interview%20Nicolas%20Ardila.m4a)
