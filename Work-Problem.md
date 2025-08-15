@@ -30,10 +30,12 @@ It's incredibly tough for many developers, especially freelancers and those just
 
 ## Situations
 
-| Situation | What? | How? | Why? | Who? |
-|-----------|-------|------|------|------|
-| 1 |  |  |  | |
-| 2 |  |  |  | |
-| 3 |  |  |  | |
-| 4 |  |  |  | |
+| Situation | What?                                                                                  | How?                                                                                   | Why?                                                                                                                                                                                                | Who?                                           |
+|-----------|-----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|
+| 1         | There is a lot of competition for freelance and job opportunities.                     | He feels frustrated while browsing platforms like Upwork and Fiverr for gigs.          | He realizes that getting noticed is hard because many people compete for the same jobs, and clients often want a lot of work for very little pay.                                                  | Fifth-semester Computer Science student.       |
+| 2         | The user wants to gain real-world experience while studying.                           | He looks motivated but concerned as he balances courses with building personal projects. | He wants to apply what he is learning in real settings to improve his skills and portfolio, giving him an advantage in future opportunities, while also earning some income.                        | Fifth-semester Computer Science student.       |
+| 3         | The user struggles to build a reputation in freelancing platforms without prior reviews. | He feels overlooked by clients when applying for gigs.                                  | He knows that clients tend to hire freelancers with established reviews, making it harder for beginners to get their first opportunities despite having skills and completed personal projects.     | Fifth-semester Computer Science student.       |
+| 4         | The user spends hours searching for decent projects but finds mostly low-pay or unvetted offers. | He feels skeptical about finding fair and flexible work, which makes him discouraged.   | He needs to earn extra money and gain experience, but most available offers have low pay, unclear requirements, or seem unreliable, making the search process time-consuming and unproductive.       | Fifth-semester Computer Science student.       |
+
+
 
