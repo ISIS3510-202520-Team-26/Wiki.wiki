@@ -1,4 +1,4 @@
-# Problem Overview
+[text](url)# Problem Overview
 Second-hand technology marketplace: exploring user experiences, trust factors, and challenges when buying or selling used tech items.
 
 # Interview 1
@@ -125,8 +125,7 @@ Faster delivery options, better tracking, more responsive customer service, and 
 **Purpose:** Gather improvement ideas directly from the user. 
 
 ## Full Interview
-[Original and translated transcript interview]()
-
+[Original and translated transcript interview](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Full-Interview)
 ## Situations
 
 | Situation | What? | How? | Why? | Who? |
