@@ -72,3 +72,7 @@ Second-hand technology marketplace: exploring user experiences, trust factors, a
 | 2 |  |  |  | |
 | 3 |  |  |  | |
 | 4 |  |  |  | |
+
+
+
+# Interview 2
