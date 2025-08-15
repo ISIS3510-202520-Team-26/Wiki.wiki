@@ -79,7 +79,7 @@ There are many food spots around campus, but no single, trusted place to see and
 
 
 ## Full Interview
-![Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/assets/audio/InterviewGastronomic_s.umanap.ogg)
+[Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/assets/audio/InterviewGastronomic_s.umanap.ogg)
 
 
 
