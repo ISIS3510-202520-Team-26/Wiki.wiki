@@ -1,5 +1,5 @@
 # Problem Overview
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+Parking at Los Andes University is highly limited, especially for students. Users often face long lines and wait several minutes just to access the only parking lot on campus. A key issue is the lack of real-time information: users don’t know if the lot is full, when spots will become available, or the estimated waiting time. This uncertainty causes frustration, inefficiency, and wasted time. Providing real-time status updates, reservations, and queue management could significantly improve the experience and optimize space usage.
 
 # Interview 1
 *Author: Juan Andres Eslava Tovar*
