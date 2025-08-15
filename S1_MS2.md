@@ -15,6 +15,7 @@ We selected **three** topics that piqued our interest.
 
 # Journey Maps
 ## Journey Map 1
+<img width="1120" height="679" alt="image" src="https://github.com/user-attachments/assets/d9291237-a408-4d98-ab47-7a9c93bc8b04" />
 
 
 ## Journey Map 2
