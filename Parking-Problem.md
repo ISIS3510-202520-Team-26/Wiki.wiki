@@ -38,7 +38,7 @@ Parking at Los Andes University is highly limited, especially for students. User
 |Resource                        | Link|
 |---------------------------------|--------|
 | Original Interview Audio  | [Download Original interview](https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3) |
-| Interview Transcription (PDF)             | [Transcript – Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/docs/interview_transcript_Gastronomic.pdf) |
+| Interview Transcription (PDF)| [Transcript – Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/docs/Interview-Parking-App.pdf) |
 | Interview summary   | [Audio Summary of the interview](https://jumpshare.com/s/VT441ufGHteIVHWC05sR) |
 
 
