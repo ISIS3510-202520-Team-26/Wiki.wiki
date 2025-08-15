@@ -12,7 +12,8 @@ We selected **three** topics that piqued our interest.
 |Resource                        | Link|
 |---------------------------------|--------|
 | Parking App Interview Summary | [Audio Summary of the interview]() |
-| Freelance Platform Interview Summary | [Audio Summary of the interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/Summary_TomasRodriguez.ogg) |
+| Freelance Platform Interview Summary | [Audio Summary of the interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/Summary_TomasRodriguez.ogg) | 
+| Marketplace | [Audio Summary of the interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/summary%20Nicolas%20ardila.m4a) |
 
 # Journey Maps
 ## Journey Map 1
