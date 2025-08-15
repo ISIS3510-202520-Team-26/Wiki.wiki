@@ -35,13 +35,29 @@ Parking at Los Andes University is highly limited, especially for students. User
 
 
 ## Full Interview
-[Original and translated transcript interview]()
+|Resource                        | Link|
+|---------------------------------|--------|
+| Download Original Interview   | [Download Original interview](https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3) |
+| Original Interview (streaming)   | [Online Original interview](https://jumpshare.com/s/VT441ufGHteIVHWC05sR) |
+| transcription (PDF)             | [Transcript – Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/docs/interview_transcript_Gastronomic.pdf) |
+
 
 ## Situations
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  | |
-| 2 |  |  |  | |
-| 3 |  |  |  | |
-| 4 |  |  |  | |
+| 1 | The student arrives at the university parking lot and finds a long line of cars waiting to get in. | They wait in line for 15–25 minutes, barely moving, feeling anxious about being late. | The parking lot is near full during peak hours and there’s no system to estimate wait time, causing uncertainty. | A university student with a busy schedule, trying to arrive on time for class. |
+| 2 | The student decides not to drive on certain days and instead uses public transport. | They check class schedules, weather, and friends’ messages before making the decision. | To avoid the stress and wasted time of finding parking when availability is uncertain. | A student who sometimes alternates between car and public transportation. |
+| 3 | The student arrives, finds no available parking, and chooses to leave for an alternative lot nearby. | They park in a private lot a few blocks away, pay extra, and walk to campus. | To make it to class despite the campus lot being full and the wait being too long. | A student with an urgent class who is willing to pay more to save time. |
+| 4 | The student expresses interest in a parking app with real-time availability and extra features. | They say it would help plan trips better, avoid wasted trips, and reduce stress. | Because real-time data and tools like reservations or virtual queues provide certainty and efficiency. | A tech-savvy student open to using digital solutions for everyday problems. |
+
+
+## Key Insights from the Interview
+
+1. **Uncertainty causes stress and wasted time:** Not knowing parking availability forces students to leave much earlier than necessary, creating frustration and inefficiency.
+
+2. **Decision to drive depends on multiple factors:** Class schedule, weather, and peer updates strongly influence whether students bring their car to campus.
+
+3. **Real-time parking data could improve planning:** Access to accurate, up-to-date occupancy information would help students make better travel decisions and avoid wasted trips.
+
+4. **Reservations and virtual queues are highly valued:** Being able to secure a spot or join a queue before arriving is seen as a major improvement to the current parking experience.
