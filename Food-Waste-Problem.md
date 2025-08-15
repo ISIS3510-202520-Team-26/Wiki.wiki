@@ -80,15 +80,6 @@ There are many food spots around campus, but no single, trusted place to see and
 
 ## Full Interview
 [Original interview](https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3)
-<audio controls src="https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3"></audio>
-
-<p><strong>Original interview</strong></p>
-
-<audio controls preload="metadata" style="width:100%;">
-  <source src="https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3" type="audio/mpeg">
-  Tu navegador no soporta el elemento <code>audio</code>. 
-  <a href="https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3">Descargar el audio</a>.
-</audio>
 
 ## Situations
 
