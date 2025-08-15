@@ -17,7 +17,7 @@ It's incredibly tough for many developers, especially freelancers and those just
 ### The Problem: Freelancing & Job Searching
 * ***Have you ever looked for freelance or project-based work? Can you tell me what that experience was like for you?***
 * ***What were your main motivations for looking for that kind of work?***
-* *** What were some of the biggest challenges you ran into while searching for work?***
+* ***What were some of the biggest challenges you ran into while searching for work?***
   * <ins>Purpose:</ins> Validate the problem with the interviewee, for later, to introduce the possible solution.
 
 ### The Solution & Willingness to Use
