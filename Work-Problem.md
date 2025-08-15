@@ -26,7 +26,7 @@ It's incredibly tough for many developers, especially freelancers and those just
   * <ins>Purpose:</ins> Present the core value proposition, see how they react and understand their needs.
 
 ## Full Interview
-[Original and translated transcript interview]()
+[Original and translated transcript interview](interview_audios/Interview_TomasRodriguez.ogg)
 
 ## Situations
 
