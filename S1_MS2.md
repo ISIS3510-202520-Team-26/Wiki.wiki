@@ -1,7 +1,7 @@
 # Poblems of Interest
 We selected **three** topics that piqued our interest.
 
-* [Gastronomic App](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Food-Waste-Problem) - Interviews by **xxxxxxxx** and **xxxxxxxxxxx**
+* [Gastronomic App](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Food-Waste-Problem) - Interviews by **Sebastian Umaña Peinado**
 * [Second Hand Technology Marketplace](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Technology-Waste-Problem) - Interviews by **Carlos Casadiego**
 * [Freelance Platform](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Work-Problem) - Interviews by **Tomas Alberto Rodriguez**
 * [Parking App](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Parking-Problem) - Interviews by **Juan Andres Eslava**
