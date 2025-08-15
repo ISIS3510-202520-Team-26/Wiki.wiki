@@ -11,12 +11,6 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 * ***xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx***
   * <ins>Purpose:</ins> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
-## Interview Structure — University Gastronomic Offer
-
-* ***Before we begin, do you consent to this interview being audio-recorded for academic purposes related to the Mobile App Development course?***
-
-  * <ins>Purpose:</ins> Get explicit consent to ensure ethical recording.
-
 * ***To start, please introduce yourself and describe your connection to the university (role, typical schedule).***
 
   * <ins>Purpose:</ins> Establish participant context and time constraints that affect dining.
