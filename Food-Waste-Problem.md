@@ -79,11 +79,11 @@ There are many food spots around campus, but no single, trusted place to see and
 
 
 ## Full Interview
-| Recurso                         | Enlace |
+|Resource                        | Link|
 |---------------------------------|--------|
-| Descargar entrevista original   | [Download Original interview](https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3) |
-| Escuchar en línea (streaming)   | [Online Original interview](https://jumpshare.com/s/VT441ufGHteIVHWC05sR) |
-| Transcripción (PDF)             | [Transcript – Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/docs/interview_transcript_Gastronomic.pdf) |
+| Download Original Interview   | [Download Original interview](https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3) |
+| Original Interview (streaming)   | [Online Original interview](https://jumpshare.com/s/VT441ufGHteIVHWC05sR) |
+| transcription (PDF)             | [Transcript – Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/docs/interview_transcript_Gastronomic.pdf) |
 
 
 ## Situations
