@@ -1,5 +1,5 @@
 # Problem Overview
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+There are many food spots around campus, but no single, trusted place to see and compare them. Without clear info on price, menus, hours, distance, and dietary options, people stick to the same places and new vendors stay invisible so a simple, up to date guide is needed.
 
 # Interview 1
 *Author: Sebastián Umaña Peinado*
