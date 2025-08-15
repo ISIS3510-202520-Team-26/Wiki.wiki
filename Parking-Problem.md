@@ -51,7 +51,7 @@ Parking at Los Andes University is highly limited, especially for students. User
 | 4 | The student expresses interest in a parking app with real-time availability and extra features. | They say it would help plan trips better, avoid wasted trips, and reduce stress. | Because real-time data and tools like reservations or virtual queues provide certainty and efficiency. | A tech-savvy student open to using digital solutions for everyday problems. |
 
 
-## Key Insights from the Interview
+## Key Insights from the Interview:
 
 1. **Uncertainty causes stress and wasted time:** Not knowing parking availability forces students to leave much earlier than necessary, creating frustration and inefficiency.
 
