@@ -10,4 +10,4 @@ Welcome to the Team 26 wiki! Here you will find all the documentation on our pro
 
 ## Kotlin
 * Carlos Casadiego - cdcp2
-* Sebastián Umaña - 
+* Sebastián Umaña - sebastian-umanap
