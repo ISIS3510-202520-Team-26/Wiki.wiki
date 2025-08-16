@@ -11,7 +11,7 @@ We selected **three** topics that piqued our interest.
 ## Interviews Summary
 |Resource                        | Link|
 |---------------------------------|--------|
-| Parking App Interview Summary | [Audio Summary of the interview]() |
+| Parking App Interview Summary | [Audio Summary of the interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/Parking-App-Summary.m4a) |
 | Freelance Platform Interview Summary | [Audio Summary of the interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/Summary_TomasRodriguez.ogg) | 
 | Marketplace | [Audio Summary of the interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/summary%20Nicolas%20ardila.m4a) |
 | Gastronomic Offer | [Audio Summary of the interview](https://jumpshare.com/share/XBfaX2fdm8pvKLHbqwKa)|
