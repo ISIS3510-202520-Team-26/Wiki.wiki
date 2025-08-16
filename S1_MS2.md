@@ -37,4 +37,4 @@ In the brainstorming session the group had a meeting in which for 3 minutes any 
 
 Solution blueprint can be found [here.](https://www.figma.com/proto/HpyWitzITLf4TjqiwucnkZ/Tech-MarketPlace?node-id=3-785&p=f&t=8FQrnhuGgJkaRuHk-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
 
-Audio explaining the solutios [here.](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/Summary_figma.ogg)
+Audio explaining the blueprint [here.](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/summary_audios/Summary_figma.ogg)
