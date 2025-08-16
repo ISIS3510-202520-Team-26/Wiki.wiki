@@ -85,6 +85,7 @@ To start, please introduce yourself and describe your connection to the universi
 | Download Original Interview   | [Download Original interview](https://github.com/user-attachments/files/21800684/InterviewGastronomic_s.umanap.mp3) |
 | Original Interview (streaming)   | [Online Original interview](https://jumpshare.com/s/VT441ufGHteIVHWC05sR) |
 | transcription (PDF)             | [Transcript – Original interview](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/docs/interview_transcript_Gastronomic.pdf) |
+| Summary of Interview|[Online Summary Interview](https://jumpshare.com/share/XBfaX2fdm8pvKLHbqwKa)|
 
 
 ## Situations
