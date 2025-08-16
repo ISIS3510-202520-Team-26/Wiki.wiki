@@ -22,7 +22,7 @@ We selected **three** topics that piqued our interest.
 
 
 ## Journey Map 2
-
+<img width="1120" height="679" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/f47a6ec7520ea49dd8a11e4426ab59fbcbad8925/images/JourneyMap2.png" />
 
 # Brainstorming Process
 
