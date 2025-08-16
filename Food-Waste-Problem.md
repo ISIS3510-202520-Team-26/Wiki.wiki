@@ -11,9 +11,9 @@ There are many food spots around campus, but no single, trusted place to see and
 
 * ***Tell me about the last time you chose where to eat near campus me through it step by step.***
 
-  * <ins>Purpose:</ins> Capture real behavior and sequence (WHAT/HOW).
+  * <ins>Purpose:</ins> Capture real behavior and sequence.
 
-* ***What triggered your decision to pick that place on that occasion?***
+* ***What triggered your decision to pick that place in that occasion?***
 
   * <ins>Purpose:</ins> Reveal decision drivers (e.g., time pressure, cravings, promotions).
 
@@ -21,33 +21,33 @@ There are many food spots around campus, but no single, trusted place to see and
 
   * <ins>Purpose:</ins> Identify discovery channels (friends, Instagram, Maps, posters).
 
-* ***When you want to try somewhere new, how do you search or choose?***
+* ***When you want to try somewhere new, how do you search,pick or choose?***
 
-  * <ins>Purpose:</ins> Map the current workflow and tools (HOW).
+  * <ins>Purpose:</ins> Map the current workflow and tools.
 
-* ***Before visiting a new spot, what information do you need to feel confident?***
+* ***Before visiting a new place o restaurant, what information do you need to feel confident or feel happy?***
 
-  * <ins>Purpose:</ins> Define key data (menu, prices, hours, wait time, distance, payment).
+  * <ins>Purpose:</ins> Define key data (menu, prices, hours, wait time, distance, payment,etc...).
 
 * ***What makes it difficult to discover or try new places around the university?***
 
   * <ins>Purpose:</ins> Surface barriers (lack of info, frequent turnover, queues, uncertainty).
 
-* ***How do you decide whether a place is trustworthy or “worth it”?***
+* ***How do you decide whether a place is trustworthy or worth it?***
 
-  * <ins>Purpose:</ins> Understand trust signals (reviews, word of mouth, cleanliness).
+  * <ins>Purpose:</ins> Understand trust and real signals (reviews, word of mouth, cleanliness).
 
 * ***Who else influences your choice of where to eat?***
 
-  * <ins>Purpose:</ins> Identify stakeholders and influence sources (WHO).
+  * <ins>Purpose:</ins> Identify stakeholders and influence sources.
 
 * ***How far are you willing to walk and how long are you willing to wait between classes?***
 
-  * <ins>Purpose:</ins> Quantify thresholds that shape options (distance/time).
+  * <ins>Purpose:</ins> Quantify thresholds that shape options (distance and time).
 
 * ***What is your usual budget for breakfast/lunch/snacks near campus? Any dietary preferences or restrictions?***
 
-  * <ins>Purpose:</ins> Capture boundaries and personalization needs (WHY).
+  * <ins>Purpose:</ins> Capture boundaries and personalization needs.
 
 * ***Describe a recent bad experience choosing or eating near campus. What went wrong and how did you handle it?***
 
@@ -73,9 +73,6 @@ There are many food spots around campus, but no single, trusted place to see and
 
   * <ins>Purpose:</ins> Surface privacy and adoption risks.
 
-* ***Is there anything we didn’t ask that would significantly improve your dining experience around campus?***
-
-  * <ins>Purpose:</ins> Open space for unexpected insights and missed needs.
 
 
 ## Full Interview
