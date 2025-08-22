@@ -82,9 +82,9 @@ These features were chosen because they:
 <img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona1.png" />
 
 ## Persona 2
-*Authors: xxxxx - xxxxx*
+*Authors: Carlos Casadiego*
 
-![Persona Compra]()
+<img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona2.png" />
 
 
 ## Persona 3
