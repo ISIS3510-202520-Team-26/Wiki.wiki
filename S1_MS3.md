@@ -47,18 +47,18 @@ These features were chosen because they:
 ## Empathy Map 1
 ***Author:** Tomas Alberto Rodriguez*
 
-<img height="1000" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathy_Map_TomasR.png" />
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathy_Map_TomasR.png" />
 
 ## Empathy Map 2
 ***Author:** Sebastian Alberto Umaña Peinado*
 
-<img height="1000" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap2.png" />
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap2.png" />
 
 
 ## Empathy Map 3
 ***Author:** Carlos Casadiego*
 
-<img height="1000" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap3.png" />
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap3.png" />
 
 
 ## Empathy Map 4
@@ -77,9 +77,9 @@ These features were chosen because they:
 # Personas
 
 ## Persona 1
-*Authors: xxxxx - xxxxxx*
+*Authors: Sebastian Alberto Umaña Peinado*
 
-![Persona]()
+<img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona1.png" />
 
 ## Persona 2
 *Authors: xxxxx - xxxxx*
