@@ -64,7 +64,7 @@ These features were chosen because they:
 ## Empathy Map 4
 ***Author:** Nicolas Ardila*
 
-![Empathy Map]()
+![Empathy Map](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/empati%20nico%20.png)
 
 
 
