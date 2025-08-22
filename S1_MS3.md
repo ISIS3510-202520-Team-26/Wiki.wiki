@@ -56,9 +56,9 @@ These features were chosen because they:
 
 
 ## Empathy Map 3
-***Author:** xxxxxx*
+***Author:** Carlos Casadiego*
 
-![empathy_map]()
+<img height="1000" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap3.png" />
 
 
 ## Empathy Map 4
