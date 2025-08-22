@@ -47,13 +47,12 @@ These features were chosen because they:
 ## Empathy Map 1
 ***Author:** Tomas Alberto Rodriguez*
 
-![Empathy Map](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathy_Map_TomasR.png)
-
+<img height="1000" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathy_Map_TomasR.png" />
 
 ## Empathy Map 2
-***Author:** xxxxx*
+***Author:** Sebastian Alberto Umaña Peinado*
 
-![Empathy Map]()
+<img height="1000" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap2.png" />
 
 
 ## Empathy Map 3
