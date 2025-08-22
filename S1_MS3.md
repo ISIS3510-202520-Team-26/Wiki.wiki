@@ -45,9 +45,9 @@ These features were chosen because they:
 # Empathy Maps
 
 ## Empathy Map 1
-***Author:** xxxx*
+***Author:** Tomas Alberto Rodriguez*
 
-![Empathy Map]()
+![Empathy Map](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathy_Map_TomasR.png)
 
 
 ## Empathy Map 2
