@@ -87,10 +87,5 @@ These features were chosen because they:
 <img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona2.png" />
 
 
-## Persona 3
-*Authors: xxxxx - xxxxx*
-
-![PERSONA SELLLER drawio]()
-
 
 # Solution Description
