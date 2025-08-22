@@ -1,4 +1,4 @@
-# Brainstorming Process
+![alt](url)# Brainstorming Process
 To generate the smart features of the Tech Marketplace, we followed the Design Thinking – Ideation phase, applying the divergence stage to generate as many ideas as possible without judgment. We used the “Yes, and…” technique to encourage creativity, avoid rejecting proposals, and build upon teammates’ ideas.
 
 All ideas were documented in a collaborative whiteboard, which resulted in a wide pool of potential smart features. The brainstorming session is shown in Figure 1 (Brainstorming Evidence).
@@ -62,7 +62,7 @@ These features were chosen because they:
 
 
 ## Empathy Map 4
-***Author:** xxxxx*
+***Author:** Nicolas Ardila*
 
 ![Empathy Map]()
 
