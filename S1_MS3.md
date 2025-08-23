@@ -69,9 +69,9 @@ These features were chosen because they:
 
 
 ## Empathy Map 5
-***Author:** xxxxxx*
+***Author:** Juan Andres Eslava*
 
-![Empathy Map]()
+![Empathy Map](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap4.png)
 
 
 # Personas
