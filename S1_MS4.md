@@ -221,5 +221,5 @@ XXXXX
 
 # VD Map
 
-![VD-MAP drawio](https://github.com/user-attachments/assets/0d24cc63-bdac-4144-8bdf-22eb929c634b)
+![VD-MAP drawio]()
 
