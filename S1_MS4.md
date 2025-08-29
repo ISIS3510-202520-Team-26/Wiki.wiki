@@ -120,14 +120,12 @@ Users will be able to upload detailed product information, compare prices, and b
 
 # Business Questions
 
-## Type 1
+### BQ 1.1  
+*Author: Carlos Casadiego*
 
-### BQ 1.1
-*Author: XXXXX*
+**Question:** "How many new product listings are created per day, and how does this number vary by category (laptops, phones, accessories, textbooks, services)?"  
+**Rationale:** This is a Type 1 question because it relies on raw telemetry of system activity (counts of listings). It helps establish baseline metrics for platform usage and highlights which categories drive the most activity.  
 
-**Question:** "XXXXX"
-
-**Rationale:** XXXXX
 
 ## Type 2
 
