@@ -74,7 +74,7 @@ Users will be able to upload detailed product information, compare prices, and b
 **Solution:** A marketplace that allows students to post and hire services within the university, with ratings and verified profiles that make collaboration faster and safer.
 
 ## PAS 7  
-**Author:** Carlos Casadiego  
+*Author: Carlos Casadiego*  
 
 **Problem:** "As a student, I often hesitate to sell my old devices because I’m afraid of dealing with last-minute cancellations or unreliable buyers."  
 **Alternatives:** "Sometimes I just give my items to friends, donate them, or keep them unused because posting in groups and marketplaces leads to too many wasted interactions."  
@@ -82,7 +82,7 @@ Users will be able to upload detailed product information, compare prices, and b
 
 
 ### PAS 8  
-**Author:** Carlos Casadiego  
+*Author: Carlos Casadiego*  
 
 **Problem:** "I want to buy affordable tech accessories, but searching through multiple groups or websites is overwhelming and I never know which options are still available."  
 **Alternatives:** "I usually scroll through WhatsApp or Instagram stories, but many posts are outdated, and I end up wasting time contacting sellers who already sold the product."  
