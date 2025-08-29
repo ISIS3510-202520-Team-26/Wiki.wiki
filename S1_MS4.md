@@ -84,9 +84,9 @@ Users will be able to upload detailed product information, compare prices, and b
 ### PAS 8  
 **Author:** Carlos Casadiego  
 
-- **Problem:** "I want to buy affordable tech accessories, but searching through multiple groups or websites is overwhelming and I never know which options are still available."  
-- **Alternatives:** "I usually scroll through WhatsApp or Instagram stories, but many posts are outdated, and I end up wasting time contacting sellers who already sold the product."  
-- **Solution:** A marketplace with updated availability status, strong search filters, and instant notifications for new listings, so students can quickly find what they need without wasting effort.  
+**Problem:** "I want to buy affordable tech accessories, but searching through multiple groups or websites is overwhelming and I never know which options are still available."  
+**Alternatives:** "I usually scroll through WhatsApp or Instagram stories, but many posts are outdated, and I end up wasting time contacting sellers who already sold the product."  
+**Solution:** A marketplace with updated availability status, strong search filters, and instant notifications for new listings, so students can quickly find what they need without wasting effort.  
 
 ## PAS 9
 *Author: XXXXX*
