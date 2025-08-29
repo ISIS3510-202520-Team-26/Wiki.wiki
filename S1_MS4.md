@@ -137,19 +137,16 @@ Users will be able to upload detailed product information, compare prices, and b
 **Rationale:** This is a Type 2 question because it directly addresses the user’s interaction with the app. By knowing where students drop off (search, checkout, payment), the team can make design and usability improvements that enhance the daily user experience and reduce frustration.  
 
 
-### BQ 2.2
-*Author: XXXXX*
+### BQ 2.2  
+*Author: Carlos Casadiego*
+**Question:** "Which filters (price, category, brand, or availability) do students use most frequently when searching for products?"  
+**Rationale:** This is a Type 2 question because it focuses on the students’ interaction with the app’s search function. Understanding which filters are most used helps prioritize UI design and ensures the platform adapts to the most common user behaviors.  
 
-**Question:** "XXXXX"
 
-**Rationale:** XXXXX
-
-### BQ 2.3
-*Author: XXXXX*
-
-**Question:** "XXXXX"
-
-**Rationale:** XXXXX
+#### BQ 2.3  
+*Author: Carlos Casadiego*  
+**Question:** "How often do students abandon the chat with a seller before completing a transaction, and at what stage does this occur most frequently?"  
+**Rationale:** This is a Type 2 question because it examines user engagement and friction points in the app’s interaction process. By identifying where conversations stall (e.g., after asking about price, product details, or payment), the marketplace can improve communication tools and reduce drop-offs.  
 
 ### BQ 2.4
 *Author: XXXXX*
