@@ -173,11 +173,11 @@ Users will be able to upload detailed product information, compare prices, and b
 **Rationale:** This is a Type 3 question because it evaluates whether a specific feature is being used and if it brings enough value to justify keeping, improving, or removing it. The answer helps the team allocate resources efficiently and focus on features that matter most to students.
 
 ### BQ 3.2
-*Author: XXXXX*
+*Author: Nicolas Ardila*
 
-**Question:** "XXXXX"
+**Question:** "Which recently deployed features in the marketplace are used fewer than X times per week on average, potentially indicating low user adoption?"
 
-**Rationale:** XXXXX
+**Rationale:** This question is essential because it directly identifies which new functionalities fail to gain traction among users. By measuring the frequency of use, the business can detect features that are not delivering value, assess whether they should be improved, redesigned, or removed, and thereby optimize resource allocation in development. It transforms vague assumptions about adoption into actionable insights.
 
 ### BQ 3.3
 *Author: Alejandro Segura Torres*
@@ -198,11 +198,11 @@ Users will be able to upload detailed product information, compare prices, and b
 ## Type 5
 
 ### BQ 5.1
-*Author: XXXXX*
+*Author: Nicolas Ardila*
 
-**Question:** "XXXXX"
+**Question:** "How does the average search duration per user (Type 1: telemetry) correlate with the adoption rate of a recently introduced category (Type 3), and what is the associated impact on weekly marketplace revenue (Type 4)?"
 
-**Rationale:** XXXX
+**Rationale:** This question integrates multiple perspectives—technical usage metrics, adoption of new features, and business outcomes. By exploring the relationship between time spent on searches and the uptake of a new category, it enables the identification of friction points in the user journey and quantifies their financial consequences. The insights can support strategic decisions such as redesigning the search experience, investing in targeted promotions, or prioritizing feature enhancements that maximize both usability and revenue growth.
 
 # VD Map
 
