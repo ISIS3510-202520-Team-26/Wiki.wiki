@@ -115,8 +115,8 @@ Users will be able to upload detailed product information, compare prices, and b
 
 
 # Context Canvas
-![CONTEXTCANVAS]()
-[CONTEXTCANVAS.pdf]()
+![CONTEXTCANVAS](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/canva%20cont.jpeg)
+
 
 
 
