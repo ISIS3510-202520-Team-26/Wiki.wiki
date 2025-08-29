@@ -56,22 +56,22 @@ Users will be able to upload detailed product information, compare prices, and b
 **Solution:** A marketplace with verified student accounts, secure transactions, and authenticity checks that make buying technology simple and trustworthy.
 
 ## PAS 5
-*Author: XXXXX*
+*Author: Tomas Alberto Rodriguez*
 
-**Problem:** "XXXXX"
+**Problem:** "I often need affordable items like calculators, headphones, or small appliances, but local stores are expensive and online orders take too long."
 
-**Alternatives:** "XXXXX"
+**Alternatives:** "I try borrowing from friends or waiting for promotions, but it’s not always practical. Some websites have better prices, but shipping delays frustrate me."
 
-**Solution:** XXXXX
+**Solution:** A student marketplace where I can instantly find nearby products at student-friendly prices and arrange quick delivery or pick-up within the campus community.
 
 ## PAS 6
-*Author: XXXXX*
+*Author: Tomas Alberto Rodriguez*
 
-**Problem:** "XXXXX"
+**Problem:** "Organizing events or projects is difficult because I can’t easily find reliable classmates who offer services like photography, tutoring, or design."
 
-**Alternatives:** "XXXXX"
+**Alternatives:** "I ask around in groups or check random Instagram accounts, but it takes a lot of time and I can’t be sure of the quality."
 
-**Solution:** XXXXX
+**Solution:** A marketplace that allows students to post and hire services within the university, with ratings and verified profiles that make collaboration faster and safer.
 
 ## PAS 7
 *Author: XXXXX*
