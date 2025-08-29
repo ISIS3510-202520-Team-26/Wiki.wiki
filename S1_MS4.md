@@ -1,10 +1,14 @@
 # Descriptions
 
 ## Problem Description
-XXXXX
+Students at the university struggle to buy and sell second-hand technology in a safe, efficient, and reliable way. Current options, such as social media groups (Whatsapp) or generic online marketplaces, are disorganized and insecure. Buyers face uncertainty about fair prices, product authenticity, and deal cancellations, while sellers often waste time with unreliable buyers, excessive bargaining, and reposting items without results.
+
+Additionally, the absence of a structured, student-focused resale system creates barriers for both sides: students who need affordable devices cannot easily find trusted sellers, and those trying to sell their items lack visibility and credibility. This results in wasted time, higher financial stress, and limited access to essential tech resources that are crucial for academic and personal use.
 
 ## Proposed Solution Description
-XXXXX
+To address this issue, we propose a student-centered digital marketplace dedicated to buying and selling technology. The platform will allow students to post items, handle transactions securely, and access a transparent rating system to build trust among peers. Key smart features include personalized product recommendations, an insights dashboard for buyers and sellers, and reliable filters to simplify decision-making.
+
+Users will be able to upload detailed product information, compare prices, and benefit from secure payment processing. For sellers, the app provides tools to reach buyers more efficiently and reduce negotiation friction. For buyers, it ensures safety, fair pricing, and personalized suggestions. By focusing on trust, simplicity, and efficiency, this solution optimizes tech distribution within the student community while reducing costs and saving time.
 
 
 # Analytics Persona
@@ -14,22 +18,24 @@ XXXXX
 # Problem-Alternatives-Solution (PAS)
 
 ## PAS 1
-*Author: XXXXX*
+*Author: Juan Andrés Eslava* 
 
-**Problem:** "XXXXX"
+**Problem:** "I want to sell my laptop or headphones quickly, but posting on WhatsApp or Facebook groups takes too much time and I don’t feel safe."  
 
-**Alternatives:** "XXXXX"
+**Alternatives:** "I usually try OLX or Facebook Marketplace, but they are messy and full of strangers. Sometimes I just keep the device or lower the price too much because I can’t find a serious buyer."  
 
-**Solution:** XXXXX
+**Solution:** A student marketplace with secure payments and verified ratings where I can sell faster, avoid scams, and deal only with trusted people from my university.  
+
 
 ## PAS 2
-*Author: XXXXX*
+*Author: Juan Andrés Eslava* 
 
-**Problem:** "XXXXX"
+**Problem:** "When I want to buy a second-hand device, I never know if the price is fair or if the product is authentic."  
 
-**Alternatives:** "XXXXX"
+**Alternatives:** "I ask my friends for advice or check different websites, but it’s confusing and takes a lot of time. In the end, I still feel insecure about the purchase."  
 
-**Solution:** XXXXX
+**Solution:** A student marketplace with transparent product information, personalized recommendations, and an insights dashboard that helps me find fair prices and trustworthy sellers quickly.  
+
 
 ## PAS 3
 *Author: XXXXX*
