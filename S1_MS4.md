@@ -107,28 +107,6 @@ XXXXX
 
 **Solution:** XXXXX
 
-## PAS 11
-*Author: XXXXX*
-
-**Problem:** "XXXXX"
-
-**Alternatives:**
-* "XXXXX"
-* "XXXXX"
-
-**Solution:** XXXXX
-
-## PAS 12
-*Author: XXXXX*
-
-**Problem:** "XXXXX"
-
-**Alternatives:**
-* "XXXXX"
-* "XXXXX"
-
-**Solution:** XXXXX
-
 
 # Context Canvas
 ![CONTEXTCANVAS]()
