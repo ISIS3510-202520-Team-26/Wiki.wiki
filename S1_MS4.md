@@ -38,22 +38,22 @@ Users will be able to upload detailed product information, compare prices, and b
 
 
 ## PAS 3
-*Author: XXXXX*
+*Author: Nicolás Ardila*
 
-**Problem:** "XXXXX"
+**Problem:** "I need to sell my textbooks at the end of the semester, but it’s hard to find buyers and I don’t want to waste time on random apps."
 
-**Alternatives:** "XXXXX"
+**Alternatives:** "I usually post on WhatsApp groups or tell my classmates, but not everyone needs the same books. Sometimes I end up keeping them or selling them too cheap."
 
-**Solution:** XXXXX
+**Solution:** A student marketplace that connects me directly with classmates who need the same courses, with filters by subject and semester, so I can sell faster at a fair price.
 
 ## PAS 4
-*Author: XXXXX*
+*Author: Nicolás Ardila*
 
-**Problem:** "XXXXX"
+**Problem:** "I want to buy a used phone or accessory, but I’m worried about scams and fake products."
 
-**Alternatives:** "XXXXX"
+**Alternatives:** "I check Facebook Marketplace or OLX, but there are too many unknown sellers. I sometimes ask friends, but options are limited."
 
-**Solution:** XXXXX
+**Solution:** A marketplace with verified student accounts, secure transactions, and authenticity checks that make buying technology simple and trustworthy.
 
 ## PAS 5
 *Author: XXXXX*
