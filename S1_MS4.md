@@ -73,23 +73,23 @@ Users will be able to upload detailed product information, compare prices, and b
 
 **Solution:** A marketplace that allows students to post and hire services within the university, with ratings and verified profiles that make collaboration faster and safer.
 
-## PAS 7
-*Author: XXXXX*
+## PAS 7  
+**Author:** Carlos Casadiego  
 
-**Problem:** "XXXXX"
+**Problem:** "As a student, I often hesitate to sell my old devices because I’m afraid of dealing with last-minute cancellations or unreliable buyers."  
+**Alternatives:** "Sometimes I just give my items to friends, donate them, or keep them unused because posting in groups and marketplaces leads to too many wasted interactions."  
+**Solution:** A student marketplace with verified buyers and an integrated commitment system that minimizes cancellations, ensuring sellers don’t waste time and can trust that deals will go through.  
 
-**Alternatives:** "XXXXX"
+---
 
-**Solution:** XXXXX
+### PAS 8  
+**Author:** Carlos Casadiego  
 
-## PAS 8
-*Author: XXXXX*
+- **Problem:** "I want to buy affordable tech accessories, but searching through multiple groups or websites is overwhelming and I never know which options are still available."  
+- **Alternatives:** "I usually scroll through WhatsApp or Instagram stories, but many posts are outdated, and I end up wasting time contacting sellers who already sold the product."  
+- **Solution:** A marketplace with updated availability status, strong search filters, and instant notifications for new listings, so students can quickly find what they need without wasting effort.  
 
-**Problem:** "XXXXX"
-
-**Alternatives:** "XXXXX"
-
-**Solution:** XXXXX
+---
 
 ## PAS 9
 *Author: XXXXX*
