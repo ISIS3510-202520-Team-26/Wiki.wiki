@@ -135,11 +135,12 @@ Users will be able to upload detailed product information, compare prices, and b
 ## Type 2
 
 ### BQ 2.1
-*Author: XXXXX*
+*Author: Juan Andrés Eslava*  
 
-**Question:** "XXXXX"
+**Question:** "At what point in the buying process do most students abandon their purchase?"  
 
-**Rationale:** XXXXX
+**Rationale:** This is a Type 2 question because it directly addresses the user’s interaction with the app. By knowing where students drop off (search, checkout, payment), the team can make design and usability improvements that enhance the daily user experience and reduce frustration.  
+
 
 ### BQ 2.2
 *Author: XXXXX*
@@ -165,11 +166,11 @@ Users will be able to upload detailed product information, compare prices, and b
 ## Type 3
 
 ### BQ 3.1
-*Author: XXXXX*
+*Author: Juan Andrés Eslava*  
 
-**Question:** "XXXXX"
+**Question:** "Do students use the insights dashboard frequently enough to justify further development?"  
 
-**Rationale:** XXXXX
+**Rationale:** This is a Type 3 question because it evaluates whether a specific feature is being used and if it brings enough value to justify keeping, improving, or removing it. The answer helps the team allocate resources efficiently and focus on features that matter most to students.
 
 ### BQ 3.2
 *Author: XXXXX*
@@ -188,11 +189,11 @@ Users will be able to upload detailed product information, compare prices, and b
 ## Type 4
 
 ### BQ 4.1
-*Author: XXXXX*
+*Author: Juan Andrés Eslava*  
 
-**Question:** "XXXXX"
+**Question:** "Which tech brands or device categories are most demanded among students, and could this data be valuable for partnerships?"  
 
-**Rationale:** XXXXX
+**Rationale:** This is a Type 4 question because it focuses on leveraging collected data beyond the app’s basic usage. By identifying demand trends, the marketplace can explore partnerships with tech companies, creating opportunities for monetization and added value for users.
 
 ## Type 5
 
