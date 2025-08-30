@@ -200,5 +200,5 @@ Users will be able to upload detailed product information, compare prices, and b
 
 # VD Map
 
-![VD-MAP drawio]()
+![VD-MAP drawio](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/4ab358ea68a33cdc3b79c6acab983d3110ceb3db/images/VD-map.png)
 
