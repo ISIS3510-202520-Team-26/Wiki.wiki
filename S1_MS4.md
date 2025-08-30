@@ -12,6 +12,7 @@ Users will be able to upload detailed product information, compare prices, and b
 
 
 # Analytics Persona
+*author: Carlos Casadiego*
 ![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/AnaliticsPersona2)
 
 
