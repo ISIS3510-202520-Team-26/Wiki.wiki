@@ -89,26 +89,25 @@ Users will be able to upload detailed product information, compare prices, and b
 **Solution:** A marketplace with updated availability status, strong search filters, and instant notifications for new listings, so students can quickly find what they need without wasting effort.  
 
 ## PAS 9
-*Author: XXXXX*
+*Author: Sebastián Alberto Umaña*
 
-**Problem:** "XXXXX"
+**Problem:** "When I try to buy affordable tech like headphones, calculators, or accessories, I never know if the price is fair or if the product is really in good condition."
 
 **Alternatives:**
-* "XXXXX"
-* "XXXXX"
+* "I usually scroll through WhatsApp or Instagram stories, but many posts are outdated. Sometimes I check e-commerce sites, but shipping is expensive or takes too long, and I’m still unsure about product authenticity."
 
-**Solution:** XXXXX
+**Solution:** A student marketplace with transparent product information, updated availability, and an insights dashboard that shows price ranges and condition ratings. This gives me confidence that I’m buying from a trusted peer at a fair price.
 
 ## PAS 10
-*Author: XXXXX*
+*Author: Sebastián Alberto Umaña*
 
-**Problem:** "XXXXX"
+**Problem:** "As a student, I often want to sell my used devices or course materials, but posting on WhatsApp or Facebook groups wastes too much time, and I end up dealing with unreliable buyers or last-minute cancellations."
 
 **Alternatives:**
-* "XXXXX"
-* "XXXXX"
+* "I usually try sharing in class groups or telling my friends, but not everyone needs the same items, so sales are slow or don’t happen at all."
+* "I sometimes post on OLX or Facebook Marketplace, but since I deal with strangers, I feel unsafe and often lower the price too much just to sell quickly."
 
-**Solution:** XXXXX
+**Solution:** A dedicated student marketplace with verified student accounts, secure payments, and visibility filters by course/semester. This way I can sell faster, avoid unreliable buyers, and feel confident about each transaction.
 
 
 # Context Canvas
