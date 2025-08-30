@@ -12,7 +12,7 @@ Users will be able to upload detailed product information, compare prices, and b
 
 
 # Analytics Persona
-![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/images/AnaliticsPersona.png)
+![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/AnaliticsPersona.png)
 
 
 # Problem-Alternatives-Solution (PAS)
