@@ -149,11 +149,11 @@ Users will be able to upload detailed product information, compare prices, and b
 **Rationale:** This is a Type 2 question because it examines user engagement and friction points in the app’s interaction process. By identifying where conversations stall (e.g., after asking about price, product details, or payment), the marketplace can improve communication tools and reduce drop-offs.  
 
 ### BQ 2.4
-*Author: XXXXX*
+*Author: Tomas Alberto Rodriguez*
 
-**Question:** "XXXXX"
+**Question:** Which sections of the marketplace app do users spend the most time on during a typical browsing session?
  
-**Rationale:** XXXXX
+**Rationale:** This question is justified because understanding where users spend the majority of their time provides actionable insights into the app’s usability and user engagement. By identifying high-traffic sections, product managers can prioritize resources toward enhancing those areas while also detecting underused sections that may require redesign, simplification, or feature repositioning. From a business perspective, this analysis ensures that user experience improvements are directly aligned with actual behavior patterns, thus increasing overall satisfaction and retention.
 
 ## Type 3
 
@@ -172,11 +172,11 @@ Users will be able to upload detailed product information, compare prices, and b
 **Rationale:** This question is essential because it directly identifies which new functionalities fail to gain traction among users. By measuring the frequency of use, the business can detect features that are not delivering value, assess whether they should be improved, redesigned, or removed, and thereby optimize resource allocation in development. It transforms vague assumptions about adoption into actionable insights.
 
 ### BQ 3.3
-*Author: Alejandro Segura Torres*
+*Author: Tomas Alberto Rodriguez*
 
-**Question:** "XXXXX"
+**Question:** For users navigating to product details, do they prefer using the quick-view overlay or opening the full product page to complete their action?
 
-**Rationale:** XXXXX
+**Rationale:** Evaluating the preference between quick-view and full-page navigation is essential to improving the decision-making flow of customers. If users overwhelmingly favor one method, the platform can streamline the design to prioritize that option, reducing friction in the purchase journey. Conversely, if preferences are split, both paths must be optimized to prevent abandonment. This insight directly impacts conversion rates, as reducing the number of unnecessary steps can accelerate transactions and improve user trust.
 
 ## Type 4
 
