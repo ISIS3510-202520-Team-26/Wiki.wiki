@@ -130,3 +130,7 @@ The platform delivers fair prices and safer transactions for buyers through escr
 ## Persona 2
 
 <img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona2.png" />
+
+# Analytics Persona
+
+![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/AnaliticsPersona2)
