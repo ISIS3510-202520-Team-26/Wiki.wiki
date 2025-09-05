@@ -432,13 +432,14 @@ XXXXXXXXXX.
 | **System Reaction** | The app detects the low-storage condition, compresses images dynamically, loads thumbnails instead of full-resolution pictures, and notifies the user with an option to clear the in-app cache without interrupting the browsing session. |
 
 ## QS 4
-| *Author: XXXXX* | QS 10 |
+| *Author: Sebastian Alberto Umaña Peinado* | QS 4 |
 |--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| **Scenario Name** | Server overload during peak demand |
+| **Quality Attributes** | Scalability, availability, performance |
+| **App Status and Context** | At the beginning of the semester, many students are simultaneously searching for laptops, lab coats, and textbooks. The app backend receives thousands of listing queries and price-check requests in a short period. |
+| **Changes in the Context** | The sudden traffic spike causes the server to approach its maximum concurrent request capacity. |
+| **System Reaction** | The system automatically scales horizontally (spinning up additional instances), applies caching to repeated queries, and introduces graceful degradation (e.g., delaying non-critical insights updates) to ensure the core marketplace remains responsive. |
+
 
 ## QS 5
 | *Author: XXXXX* | QS 10 |
