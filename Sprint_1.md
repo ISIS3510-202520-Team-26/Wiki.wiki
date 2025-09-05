@@ -118,3 +118,15 @@ The platform delivers fair prices and safer transactions for buyers through escr
 * "I sometimes post on OLX or Facebook Marketplace, but since I deal with strangers, I feel unsafe and often lower the price too much just to sell quickly."
 
 **Solution:** A dedicated student marketplace with verified student accounts, secure payments, and visibility filters by course/semester. This way I can sell faster, avoid unreliable buyers, and feel confident about each transaction.
+
+
+
+# Personas
+
+## Persona 1
+
+<img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona1.png" />
+
+## Persona 2
+
+<img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona2.png" />
