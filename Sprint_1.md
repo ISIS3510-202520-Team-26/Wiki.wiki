@@ -27,6 +27,7 @@ Aggregated and anonymized demand trends (popular models, price bands, seasonalit
 
 The platform delivers fair prices and safer transactions for buyers through escrow, verified university identities, and an on-campus handoff flow. Sellers convert faster with suggested pricing based on real campus comps and visibility tools that reduce time wasted on low-intent leads. For the university community, it fosters a circular economy that extends device life, reduces e-waste, and lowers total cost of ownership—making essential technology more accessible while reinforcing trust inside the campus ecosystem.
 
+</details>
 <details>
 <summary><h1> Problem-Alternatives-Solution (PAS) </h1></summary>
 <be>
