@@ -259,11 +259,11 @@ The platform delivers fair prices and safer transactions for buyers through escr
 **Rationale:** Evaluating the preference between quick-view and full-page navigation is essential to improving the decision-making flow of customers. If users overwhelmingly favor one method, the platform can streamline the design to prioritize that option, reducing friction in the purchase journey. Conversely, if preferences are split, both paths must be optimized to prevent abandonment. This insight directly impacts conversion rates, as reducing the number of unnecessary steps can accelerate transactions and improve user trust.
 
 ### BQ 3.4
-*Author: XXXXX*
+*Author: Sebastian Alberto Umaña Peinado*
 
-**Question:** "XXXXX"
+**Question:** "Do students actively use the price-suggestion tool when creating listings, and does its usage correlate with faster sales compared to listings without suggested pricing?"
 
-**Rationale:** XXXXX
+**Rationale:** This is a Type 3 question because it evaluates the adoption and effectiveness of a specific feature (the price-suggestion tool). The insight helps the team decide whether to continue investing in improving this functionality, simplify its design, or even de-prioritize it if students rarely use it or if it doesn’t actually accelerate transactions. This ensures that development resources are directed toward features that genuinely reduce friction and increase trust in the marketplace.
 
 
 ## Type 4
