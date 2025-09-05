@@ -200,11 +200,11 @@ The platform delivers fair prices and safer transactions for buyers through escr
 **Rationale:** This is a Type 1 question because it relies on raw telemetry of system activity (counts of listings). It helps establish baseline metrics for platform usage and highlights which categories drive the most activity.  
 
 ### BQ 1.2  
-*Author: XXXXX*
+*Author: Sebastian Alberto Umaña Peinado*
 
-**Question:** "XXXXX"  
+**Question:** "What percentage of escrow-protected transactions fail to complete due to buyer or seller cancellation, and at which step of the flow (listing viewed, chat initiated, payment made) do most cancellations occur?" 
 
-**Rationale:** XXXXX
+**Rationale:** This is a Type 1 question because it relies on internal telemetry data from system activity logs. The answer helps the development team measure friction in the transaction flow and identify where improvements are needed to increase the overall completion rate of secure sales.
 
 
 ## Type 2
