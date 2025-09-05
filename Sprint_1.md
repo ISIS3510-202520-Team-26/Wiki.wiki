@@ -132,14 +132,17 @@ The platform delivers fair prices and safer transactions for buyers through escr
 <be>
 
 ## Persona 1
+*Authors: Sebastian Alberto Umaña Peinado*
 
 <img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona1.png" />
 
 ## Persona 2
+*Authors: Carlos Casadiego*
 
 <img width="1200" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Persona2.png" />
 
 # Analytics Persona
+*Authors: Carlos Casadiego*
 
 ![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/AnaliticsPersona2)
 
@@ -149,26 +152,31 @@ The platform delivers fair prices and safer transactions for buyers through escr
 <be>
 
 ## Empathy Map 1
+***Author:** Tomas Alberto Rodriguez*
 
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathy_Map_TomasR.png" />
 
 ## Empathy Map 2
+***Author:** Sebastian Alberto Umaña Peinado*
 
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap2.png" />
 
 
 ## Empathy Map 3
+***Author:** Carlos Casadiego*
 
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap3.png" />
 
 
 ## Empathy Map 4
+***Author:** Nicolas Ardila*
 
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/empati%20nico%20.png" />
 
 
 
 ## Empathy Map 5
+***Author:** Juan Andres Eslava*
 
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap4.png" />
 
