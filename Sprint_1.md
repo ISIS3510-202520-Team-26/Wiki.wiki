@@ -387,14 +387,22 @@ Execution Context: The seller is on the “Offers” screen of the mobile app, w
 
 
 ## FS 7
-*Author: XXXXXXX*
+*Author: Tomas Alberto Rodriguez*
 
-XXXXXXXX.
+- User Action: The buyer adds multiple items from the same seller (headphones + monitor) to a “Bundle,” requests a combined price, and selects “Single Checkout with Escrow.”
+
+- System Response: The system verifies that all items are available, suggests a fair combined price range based on recent campus sales, and enables the seller to counter with a bundled discount. Once both parties agree, the system creates a unified escrow transaction, reserves the inventory, and schedules a single pickup event with a consolidated QR/PIN verification flow.
+
+- Execution Context: The buyer is browsing on the web app from a laptop, aiming to save time and fees by consolidating purchases with one trusted seller.
 
 ## FS 8
-*Author: XXXXXXXX*
+*Author: Tomas Alberto Rodriguez*
 
-XXXXXXXXXX.
+- User Action: After pickup, the buyer reports that the monitor shows intermittent flickering and taps “Open Dispute,” uploading a short video and a description within the 24-hour protection window.
+
+- System Response: The system freezes the escrow release, requests evidence from both parties, and applies a triage policy (e.g., “Item not as described”). It analyzes metadata (timestamps, chat history, listing photos), notifies a moderator if needed, and proposes resolutions: partial refund, full refund upon return, or case dismissal. Once resolved, the system updates payouts accordingly and prompts both users to leave ratings and feedback.
+
+- Execution Context: The buyer is on the “Order Details” screen, within the protected period, using mobile data off-campus but still under the marketplace’s student-only environment and policies.
 
 ## FS 9
 *Author: XXXXXXX*
