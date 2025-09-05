@@ -451,3 +451,9 @@ XXXXXXXXXX.
 | System Reaction |   |
 
 </details>
+# Ethics Video
+[OneDrive Video File]()
+
+# Contributions
+Team contributions are identified through the *Author* and *Authors* tags in each section of this page. When no specific author is mentioned, the content is understood to have been discussed and developed collectively, meaning authorship is shared among the six members.
+
