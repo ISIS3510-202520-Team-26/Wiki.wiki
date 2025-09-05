@@ -161,3 +161,116 @@ The platform delivers fair prices and safer transactions for buyers through escr
 ## Empathy Map 5
 
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap4.png" />
+
+
+# Business Questions
+
+### BQ 1.1  
+*Author: Carlos Casadiego*
+
+**Question:** "How many new product listings are created per day, and how does this number vary by category (laptops, phones, accessories, textbooks, services)?"  
+**Rationale:** This is a Type 1 question because it relies on raw telemetry of system activity (counts of listings). It helps establish baseline metrics for platform usage and highlights which categories drive the most activity.  
+
+### BQ 1.2  
+*Author: XXXXX*
+
+**Question:** "XXXXX"  
+
+**Rationale:** XXXXX
+
+
+## Type 2
+
+### BQ 2.1
+*Author: Juan Andrés Eslava*  
+
+**Question:** "At what point in the buying process do most students abandon their purchase?"  
+
+**Rationale:** This is a Type 2 question because it directly addresses the user’s interaction with the app. By knowing where students drop off (search, checkout, payment), the team can make design and usability improvements that enhance the daily user experience and reduce frustration.  
+
+
+### BQ 2.2  
+*Author: Carlos Casadiego*
+**Question:** "Which filters (price, category, brand, or availability) do students use most frequently when searching for products?"  
+**Rationale:** This is a Type 2 question because it focuses on the students’ interaction with the app’s search function. Understanding which filters are most used helps prioritize UI design and ensures the platform adapts to the most common user behaviors.  
+
+
+#### BQ 2.3  
+*Author: Carlos Casadiego*  
+**Question:** "How often do students abandon the chat with a seller before completing a transaction, and at what stage does this occur most frequently?"  
+**Rationale:** This is a Type 2 question because it examines user engagement and friction points in the app’s interaction process. By identifying where conversations stall (e.g., after asking about price, product details, or payment), the marketplace can improve communication tools and reduce drop-offs.  
+
+### BQ 2.4
+*Author: Tomas Alberto Rodriguez*
+
+**Question:** Which sections of the marketplace app do users spend the most time on during a typical browsing session?
+ 
+**Rationale:** This question is justified because understanding where users spend the majority of their time provides actionable insights into the app’s usability and user engagement. By identifying high-traffic sections, product managers can prioritize resources toward enhancing those areas while also detecting underused sections that may require redesign, simplification, or feature repositioning. From a business perspective, this analysis ensures that user experience improvements are directly aligned with actual behavior patterns, thus increasing overall satisfaction and retention.
+
+## Type 3
+
+### BQ 3.1
+*Author: Juan Andrés Eslava*  
+
+**Question:** "Do students use the insights dashboard frequently enough to justify further development?"  
+
+**Rationale:** This is a Type 3 question because it evaluates whether a specific feature is being used and if it brings enough value to justify keeping, improving, or removing it. The answer helps the team allocate resources efficiently and focus on features that matter most to students.
+
+### BQ 3.2
+*Author: Nicolas Ardila*
+
+**Question:** "Which recently deployed features in the marketplace are used fewer than X times per week on average, potentially indicating low user adoption?"
+
+**Rationale:** This question is essential because it directly identifies which new functionalities fail to gain traction among users. By measuring the frequency of use, the business can detect features that are not delivering value, assess whether they should be improved, redesigned, or removed, and thereby optimize resource allocation in development. It transforms vague assumptions about adoption into actionable insights.
+
+### BQ 3.3
+*Author: Tomas Alberto Rodriguez*
+
+**Question:** For users navigating to product details, do they prefer using the quick-view overlay or opening the full product page to complete their action?
+
+**Rationale:** Evaluating the preference between quick-view and full-page navigation is essential to improving the decision-making flow of customers. If users overwhelmingly favor one method, the platform can streamline the design to prioritize that option, reducing friction in the purchase journey. Conversely, if preferences are split, both paths must be optimized to prevent abandonment. This insight directly impacts conversion rates, as reducing the number of unnecessary steps can accelerate transactions and improve user trust.
+
+### BQ 3.4
+*Author: XXXXX*
+
+**Question:** "XXXXX"
+
+**Rationale:** XXXXX
+
+
+## Type 4
+
+### BQ 4.1
+*Author: Juan Andrés Eslava*  
+
+**Question:** "Which tech brands or device categories are most demanded among students, and could this data be valuable for partnerships?"  
+
+**Rationale:** This is a Type 4 question because it focuses on leveraging collected data beyond the app’s basic usage. By identifying demand trends, the marketplace can explore partnerships with tech companies, creating opportunities for monetization and added value for users.
+
+### BQ 4.2
+*Author: XXXXXX*  
+
+**Question:** "XXXXX"  
+
+**Rationale:**  XXXXXX
+
+
+## Type 5
+
+### BQ 5.1
+*Author: Nicolas Ardila*
+
+**Question:** "How does the average search duration per user (Type 1: telemetry) correlate with the adoption rate of a recently introduced category (Type 3), and what is the associated impact on weekly marketplace revenue (Type 4)?"
+
+**Rationale:** This question integrates multiple perspectives—technical usage metrics, adoption of new features, and business outcomes. By exploring the relationship between time spent on searches and the uptake of a new category, it enables the identification of friction points in the user journey and quantifies their financial consequences. The insights can support strategic decisions such as redesigning the search experience, investing in targeted promotions, or prioritizing feature enhancements that maximize both usability and revenue growth.
+
+### BQ 5.2
+*Author: XXXXXXX*
+
+**Question:** "XXXXXX"
+
+**Rationale:** XXXXXX
+
+# VD Map
+
+![VD-MAP drawio]()
