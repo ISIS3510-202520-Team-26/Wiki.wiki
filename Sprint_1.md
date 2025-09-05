@@ -317,14 +317,14 @@ By combining these views, the question explores not only how platform trust shap
 <be>
 
 ## FS 1
-*Author: XXXXXXX*
+*Author: Juan Andrés Eslava Tovar*
 
-XXXXXXXX.
+As a user who wants to sell a device in the app, I want to easily create a new listing by entering all the relevant details of the device (brand, model, specs, price, condition, and photos) so that I can quickly post my product and start receiving purchase offers. (Using the creation interface).
 
 ## FS 2
-*Author: XXXXXXXX*
+*Author: Juan Andrés Eslava Tovar*
 
-XXXXXXXXXX.
+As a user who is looking for a specific device, I want to filter and sort listings by price, condition, brand, and year so that I can quickly find the best option for me. (Using the filtering and sorting options).
 
 ## FS 3
 *Author: XXXXXXX*
