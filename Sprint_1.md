@@ -319,12 +319,22 @@ By combining these views, the question explores not only how platform trust shap
 ## FS 1
 *Author: Juan Andrés Eslava Tovar*
 
-As a user who wants to sell a device in the app, I want to easily create a new listing by entering all the relevant details of the device (brand, model, specs, price, condition, and photos) so that I can quickly post my product and start receiving purchase offers. (Using the creation interface).
+*User Action:* The user creates a new listing for a device, entering brand, model, specs, price, condition, and uploading photos.  
+
+*System Response:* The system validates the information, compresses the images, and publishes the listing, making it immediately visible in the marketplace.  
+
+*Execution Context:* The user is on the “Create Listing” screen of the mobile app, connected to the internet, and using their student account.  
+
 
 ## FS 2
 *Author: Juan Andrés Eslava Tovar*
 
-As a user who is looking for a specific device, I want to filter and sort listings by price, condition, brand, and year so that I can quickly find the best option for me. (Using the filtering and sorting options).
+*User Action:* The user applies filters such as price, brand, year, and condition to search for a specific device.  
+
+*System Response:* The system quickly processes the filters, optimizes the query, and displays updated search results in under one second.  
+
+*Execution Context:* The user is browsing the marketplace on the mobile app during peak hours, with multiple listings available.  
+
 
 ## FS 3
 *Author: Sebastian Alberto Umaña Peinado*
