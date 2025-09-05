@@ -350,8 +350,6 @@ As a user who is looking for a specific device, I want to filter and sort listin
 - **Execution Context**  
   The student is busy with clinical rotations and wants to sell quickly and securely, making sure the listing is visible to buyers who need those books while avoiding wasted time with unreliable leads.
 
-XXXXXXXXXX.
-
 ## FS 5
 *Author: XXXXXXX*
 
