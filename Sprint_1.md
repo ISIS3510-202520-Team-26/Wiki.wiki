@@ -358,7 +358,7 @@ The user is browsing the marketplace on the mobile app during peak hours, with m
 *Author: Sebastian Alberto Umaña Peinado*
 
 - **User Action**  
-  The student creates a new listing for a *textbook bundle (Anatomy Moore + Gray)*, uploads photos, and sets the condition of the books.
+  The student creates a new listing for a *textbook bundle (Anatomy Moore)*, uploads photos, and sets the condition of the books.
 
 - **System Response**  
   The app validates that all required fields are complete, confirms the listing details, and publishes it with escrow enabled as the default payment method. The system also makes the listing searchable by category and keywords.
