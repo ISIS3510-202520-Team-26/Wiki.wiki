@@ -388,22 +388,23 @@ XXXXXXXXXX.
 <be>
 
 ## QS 1
-| *Author: XXXXX* | QS 10 |
-|--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| *Author: Juan Andrés Eslava Tovar* | QS 1 |
+|------------------------------------|------|
+| Scenario Name | Listing Draft Recoverability |
+| Quality Attributes | Recoverability, Reliability, Usability |
+| App Status and Context | The user is creating a new listing for a device and has already uploaded photos and entered specs. |
+| Changes in the Context | The app suddenly closes or the phone runs out of battery before publishing. |
+| System Reaction | The system automatically saves a local draft of the listing with all the entered data and images. When the user reopens the app, the draft is restored so they can continue without losing progress. |
+
 
 ## QS 2
-| *Author: XXXXX* | QS 10 |
-|--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| *Author: Juan Andrés Eslava Tovar* | QS 2 |
+|------------------------------------|------|
+| Scenario Name | Efficient Filtering and Sorting |
+| Quality Attributes | Performance, Responsiveness, Usability |
+| App Status and Context | The user is browsing listings and applies multiple filters (price, brand, year, condition) simultaneously. |
+| Changes in the Context | The query becomes more complex and could slow down the search results. |
+| System Reaction | The system optimizes queries with indexed searches and caching, ensuring results are delivered in under one second while keeping the interface smooth and responsive. |
 
 ## QS 3
 | *Author: XXXXX* | QS 10 |
