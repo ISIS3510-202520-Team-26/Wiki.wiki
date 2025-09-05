@@ -449,24 +449,24 @@ XXXXXXXXXX.
 | **Changes in the Context** | The sudden traffic spike causes the server to approach its maximum concurrent request capacity. |
 | **System Reaction** | The system automatically scales horizontally (spinning up additional instances), applies caching to repeated queries, and introduces graceful degradation (e.g., delaying non-critical insights updates) to ensure the core marketplace remains responsive. |
 
-
 ## QS 5
-| *Author: XXXXX* | QS 10 |
+| *Author: Nicolás Ardila* | QS 5 |
 |--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| **Scenario Name** | Payment Idempotency & Escrow Consistency |
+| **Quality Attributes** | Reliability, Integrity, Fault Tolerance |
+| **App Status and Context** | A buyer confirms checkout with escrow enabled; payment goes through a third-party processor. |
+| **Changes in the Context** | The buyer’s connection drops exactly when the “Pay” request is submitted, causing client retries. |
+| **System Reaction** | The backend uses idempotency keys and atomic ledger writes to guarantee a single charge; pending records are reconciled safely and the UI shows a stable status (“Processing—safe to close”). |
 
 ## QS 6
-| *Author: XXXXX* | QS 10 |
+| *Author: Nicolás Ardila* | QS 6 |
 |--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| **Scenario Name** | Privacy-Preserving Messaging & Receipts |
+| **Quality Attributes** | Security, Privacy, Compliance |
+| **App Status and Context** | Buyer and seller exchange messages/photos in an order thread; a receipt is generated after delivery. |
+| **Changes in the Context** | A user tries to share sensitive data (ID number, phone, bank details) or images with embedded PII. |
+| **System Reaction** | The system enforces encryption, detects PII, and prompts redaction before sending. Sensitive fields are masked in chat/receipts; receipts use pseudonymous order IDs and short-lived media links. |
+
 
 ## QS 7
 | *Author: XXXXX* | QS 10 |
