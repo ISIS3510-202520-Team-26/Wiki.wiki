@@ -132,6 +132,8 @@ The platform delivers fair prices and safer transactions for buyers through escr
 
 ![CONTEXTCANVAS](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Context_Canva.png)
 
+> It is recommended to open it in a new tab!
+
 </details>
 
 <details>
