@@ -125,7 +125,15 @@ The platform delivers fair prices and safer transactions for buyers through escr
 **Solution:** A dedicated student marketplace with verified student accounts, secure payments, and visibility filters by course/semester. This way I can sell faster, avoid unreliable buyers, and feel confident about each transaction.
 
 </details>
+<details>
+<summary><h1> Context Canvas </h1></summary>
+<be>
 
+
+![CONTEXTCANVAS]()
+
+[CONTEXTCANVAS.pdf]()
+</details>
 
 <details>
 <summary><h1> Personas </h1></summary>
