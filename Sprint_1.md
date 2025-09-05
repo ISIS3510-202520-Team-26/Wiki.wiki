@@ -319,21 +319,27 @@ By combining these views, the question explores not only how platform trust shap
 ## FS 1
 *Author: Juan Andrés Eslava Tovar*
 
-*User Action:* The user creates a new listing for a device, entering brand, model, specs, price, condition, and uploading photos.  
+- **User Action:**
+The user creates a new listing for a device, entering brand, model, specs, price, condition, and uploading photos.  
 
-*System Response:* The system validates the information, compresses the images, and publishes the listing, making it immediately visible in the marketplace.  
+- **System Response:**
+The system validates the information, compresses the images, and publishes the listing, making it immediately visible in the marketplace.  
 
-*Execution Context:* The user is on the “Create Listing” screen of the mobile app, connected to the internet, and using their student account.  
+- **Execution Context:**
+The user is on the “Create Listing” screen of the mobile app, connected to the internet, and using their student account.  
 
 
 ## FS 2
 *Author: Juan Andrés Eslava Tovar*
 
-*User Action:* The user applies filters such as price, brand, year, and condition to search for a specific device.  
+- **User Action:**
+The user applies filters such as price, brand, year, and condition to search for a specific device.  
 
-*System Response:* The system quickly processes the filters, optimizes the query, and displays updated search results in under one second.  
+- **System Response:**
+The system quickly processes the filters, optimizes the query, and displays updated search results in under one second.  
 
-*Execution Context:* The user is browsing the marketplace on the mobile app during peak hours, with multiple listings available.  
+- **Execution Context:**
+The user is browsing the marketplace on the mobile app during peak hours, with multiple listings available.  
 
 
 ## FS 3
