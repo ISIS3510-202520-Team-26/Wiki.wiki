@@ -277,6 +277,7 @@ The platform delivers fair prices and safer transactions for buyers through escr
 
 **Rationale:** XXXXXX
 
+</details>
 <details>
 <summary><h1> VD Map </h1></summary>
 <be>
@@ -341,7 +342,6 @@ XXXXXXXXXX.
 
 
 </details>
-
 <details>
 <summary><h1> Quality Scenarios (QSs) </h1></summary>
 <be>
