@@ -130,9 +130,8 @@ The platform delivers fair prices and safer transactions for buyers through escr
 <be>
 
 
-![CONTEXTCANVAS]()
+![CONTEXTCANVAS](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Context_Canva.png)
 
-[CONTEXTCANVAS.pdf]()
 </details>
 
 <details>
