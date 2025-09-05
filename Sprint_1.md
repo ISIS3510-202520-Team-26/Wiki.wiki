@@ -475,24 +475,24 @@ XXXXXXXXXX.
 | **Changes in the Context** | A user tries to share sensitive data (ID number, phone, bank details) or images with embedded PII. |
 | **System Reaction** | The system enforces encryption, detects PII, and prompts redaction before sending. Sensitive fields are masked in chat/receipts; receipts use pseudonymous order IDs and short-lived media links. |
 
-
 ## QS 7
-| *Author: XXXXX* | QS 10 |
+| Author: Tomas Alberto Rodriguez | QS 7 |
 |--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| *Scenario Name* | Accessibility-First Purchase Flow |
+| *Quality Attributes* | Accessibility, Usability, Robustness |
+| *App Status and Context* | A buyer uses a screen reader and keyboard-only navigation to purchase a textbook on a low-end device. |
+| *Changes in the Context* | High-contrast mode is enabled and animations are disabled. |
+| *System Reaction* | The UI provides semantic landmarks (ARIA roles), logical tab order, visible focus, reduced motion, and alt text; all steps (Add to Cart → Pay) remain fully operable with assistive tech. |
 
 ## QS 8
-| *Author: XXXXX* | QS 10 |
+| Author: Tomas Alberto Rodriguez| QS 8 |
 |--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| *Scenario Name* | Inventory Consistency Under Concurrent Demand |
+| *Quality Attributes* | Consistency, Scalability, Reliability |
+| *App Status and Context* | A limited-stock item is added to many carts during a flash sale. |
+| *Changes in the Context* | Multiple checkouts target the last unit simultaneously. |
+| *System Reaction* | The system applies optimistic locking and final stock revalidation in a single transaction. Losing buyers get a clear “Out of stock” result and can enable restock alerts; overselling is prevented. |
+
 
 ## QS 9
 | *Author: XXXXX* | QS 10 |
