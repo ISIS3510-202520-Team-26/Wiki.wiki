@@ -276,11 +276,11 @@ The platform delivers fair prices and safer transactions for buyers through escr
 **Rationale:** This is a Type 4 question because it focuses on leveraging collected data beyond the app’s basic usage. By identifying demand trends, the marketplace can explore partnerships with tech companies, creating opportunities for monetization and added value for users.
 
 ### BQ 4.2
-*Author: XXXXXX*  
+*Author: Sebastian Alberto Umaña Peinado*  
 
-**Question:** "XXXXX"  
+**Question:** "What second-hand categories (e.g., textbooks, lab coats, electronics, accessories) show the highest growth in listings and purchases, and how could this aggregated demand data be offered to campus stores or event organizers to inform inventory and promotions?"  
 
-**Rationale:**  XXXXXX
+**Rationale:**  This is a Type 4 question because it takes internal data about marketplace trends and looks at how it can create external business value. By identifying which categories are growing fastest, the platform can partner with local bookstores, lab supply shops, or campus fairs, providing them insights for stocking and promotions. Students don’t directly consume this information, but it becomes a new revenue channel for the platform through partnerships and data services.
 
 
 ## Type 5
