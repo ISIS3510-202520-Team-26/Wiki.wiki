@@ -121,7 +121,9 @@ The platform delivers fair prices and safer transactions for buyers through escr
 
 
 
-# Personas
+<details>
+<summary><h1> Personas </h1></summary>
+<be>
 
 ## Persona 1
 
@@ -136,7 +138,9 @@ The platform delivers fair prices and safer transactions for buyers through escr
 ![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/AnaliticsPersona2)
 
 
-# Empathy Maps
+<details>
+<summary><h1> Empathy Maps </h1></summary>
+<be>
 
 ## Empathy Map 1
 
@@ -163,7 +167,9 @@ The platform delivers fair prices and safer transactions for buyers through escr
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap4.png" />
 
 
-# Business Questions
+<details>
+<summary><h1> Business Questions (BQs) </h1></summary>
+<be>
 
 ### BQ 1.1  
 *Author: Carlos Casadiego*
@@ -271,6 +277,163 @@ The platform delivers fair prices and safer transactions for buyers through escr
 
 **Rationale:** XXXXXX
 
-# VD Map
+<details>
+<summary><h1> VD Map </h1></summary>
+<be>
 
 ![VD-MAP drawio]()
+
+
+<details>
+<summary><h1> Functional Scenarios (FSs) </h1></summary>
+<be>
+
+## FS 1
+*Author: XXXXXXX*
+
+XXXXXXXX.
+
+## FS 2
+*Author: XXXXXXXX*
+
+XXXXXXXXXX.
+
+## FS 3
+*Author: XXXXXXX*
+
+XXXXXXXX.
+
+## FS 4
+*Author: XXXXXXXX*
+
+XXXXXXXXXX.
+
+## FS 5
+*Author: XXXXXXX*
+
+XXXXXXXX.
+
+## FS 6
+*Author: XXXXXXXX*
+
+XXXXXXXXXX.
+
+
+## FS 7
+*Author: XXXXXXX*
+
+XXXXXXXX.
+
+## FS 8
+*Author: XXXXXXXX*
+
+XXXXXXXXXX.
+
+## FS 9
+*Author: XXXXXXX*
+
+XXXXXXXX.
+
+## FS 10
+*Author: XXXXXXXX*
+
+XXXXXXXXXX.
+
+
+</details>
+
+<details>
+<summary><h1> Quality Scenarios (QSs) </h1></summary>
+<be>
+
+## QS 1
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 2
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 3
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 4
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 5
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 6
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 7
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 8
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 9
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+## QS 10
+| *Author: XXXXX* | QS 10 |
+|--------------------|------|
+| Scenario Name | |
+| Quality Attributes |  |
+| App Status and Context |  |
+| Changes in the Context |  |
+| System Reaction |   |
+
+</details>
