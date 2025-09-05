@@ -368,14 +368,22 @@ The user is browsing the marketplace on the mobile app during peak hours, with m
   The student is busy with clinical rotations and wants to sell quickly and securely, making sure the listing is visible to buyers who need those books while avoiding wasted time with unreliable leads.
 
 ## FS 5
-*Author: XXXXXXX*
+*Author: Nicolás Ardila*
 
-XXXXXXXX.
+User Action: The buyer opens a listing for a used laptop, taps “Make Offer,” proposes a new price, and requests an in-person pickup window on campus.
+
+System Response: The system validates the buyer’s eligibility (verified student account and positive standing), creates a time-boxed offer with an auto-expire timer, notifies the seller in real time, and initiates a secure chat thread tied to the offer. If the seller accepts, the system locks funds in escrow and prompts both parties to select a pickup location and time slot.
+
+Execution Context: The buyer is using the mobile app over campus Wi-Fi, during peak hours, and prefers a face-to-face exchange with escrow to avoid scams.
 
 ## FS 6
-*Author: XXXXXXXX*
+*Author: Nicolás Ardila*
 
-XXXXXXXXXX.
+User Action: The seller reviews an incoming offer, taps “Accept,” and chooses “Escrow with QR Verification” as the delivery method. At the meeting, the seller presents a one-time QR code for confirmation.
+
+System Response: Upon acceptance, the system places the buyer’s payment on hold, generates paired verification tokens (QR for seller, PIN for buyer), and shares a map pin for the agreed pickup spot. When the QR is scanned and the buyer enters the PIN, the system marks the item as delivered, releases funds to the seller’s pending balance, and issues both parties a digital receipt.
+
+Execution Context: The seller is on the “Offers” screen of the mobile app, with push notifications enabled, and meets the buyer at a designated campus location monitored by security.
 
 
 ## FS 7
