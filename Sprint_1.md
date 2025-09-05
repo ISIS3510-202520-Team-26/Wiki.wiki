@@ -137,7 +137,7 @@ The platform delivers fair prices and safer transactions for buyers through escr
 
 ![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/AnaliticsPersona2)
 
-
+</details>
 <details>
 <summary><h1> Empathy Maps </h1></summary>
 <be>
@@ -166,7 +166,7 @@ The platform delivers fair prices and safer transactions for buyers through escr
 
 <img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap4.png" />
 
-
+</details>
 <details>
 <summary><h1> Business Questions (BQs) </h1></summary>
 <be>
@@ -283,7 +283,7 @@ The platform delivers fair prices and safer transactions for buyers through escr
 
 ![VD-MAP drawio]()
 
-
+</details>
 <details>
 <summary><h1> Functional Scenarios (FSs) </h1></summary>
 <be>
