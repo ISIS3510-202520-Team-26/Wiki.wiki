@@ -134,3 +134,30 @@ The platform delivers fair prices and safer transactions for buyers through escr
 # Analytics Persona
 
 ![Analytics Persona](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/AnaliticsPersona2)
+
+
+# Empathy Maps
+
+## Empathy Map 1
+
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathy_Map_TomasR.png" />
+
+## Empathy Map 2
+
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap2.png" />
+
+
+## Empathy Map 3
+
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap3.png" />
+
+
+## Empathy Map 4
+
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/empati%20nico%20.png" />
+
+
+
+## Empathy Map 5
+
+<img width="700" alt="image" src="https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/Empathymap4.png" />
