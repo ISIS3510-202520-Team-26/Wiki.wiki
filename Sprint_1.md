@@ -423,13 +423,13 @@ XXXXXXXXXX.
 | System Reaction | The system optimizes queries with indexed searches and caching, ensuring results are delivered in under one second while keeping the interface smooth and responsive. |
 
 ## QS 3
-| *Author: XXXXX* | QS 10 |
+| *Author: Sebastian Alberto Umaña Peinado* | QS 3 |
 |--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| **Scenario Name** | Low storage space in the buyer’s phone |
+| **Quality Attributes** | Usability, resilience, GUI responsiveness |
+| **App Status and Context** | A student is browsing listings with multiple product photos (laptops, textbooks, lab coats) while the device has almost no free storage left. |
+| **Changes in the Context** | The operating system blocks the download of large images and cached files due to insufficient storage. |
+| **System Reaction** | The app detects the low-storage condition, compresses images dynamically, loads thumbnails instead of full-resolution pictures, and notifies the user with an option to clear the in-app cache without interrupting the browsing session. |
 
 ## QS 4
 | *Author: XXXXX* | QS 10 |
