@@ -327,12 +327,28 @@ As a user who wants to sell a device in the app, I want to easily create a new l
 As a user who is looking for a specific device, I want to filter and sort listings by price, condition, brand, and year so that I can quickly find the best option for me. (Using the filtering and sorting options).
 
 ## FS 3
-*Author: XXXXXXX*
+*Author: Sebastian Alberto Umaña Peinado*
 
-XXXXXXXX.
+- **User Action**  
+  The student searches for a used *lab coat* and applies filters for size “M” and location “Campus North.”
+
+- **System Response**  
+  The app displays a list of relevant listings, highlights sellers with high ratings, and shows a price range comparison (“Fair price: $55k–$70k COP”) based on recent campus sales.
+
+- **Execution Context**  
+  The student urgently needs a lab coat for upcoming classes and wants to ensure they are paying a fair price while dealing only with trusted sellers.
 
 ## FS 4
-*Author: XXXXXXXX*
+*Author: Sebastian Alberto Umaña Peinado*
+
+- **User Action**  
+  The student creates a new listing for a *textbook bundle (Anatomy — Moore + Gray)*, uploads photos, and sets the condition of the books.
+
+- **System Response**  
+  The app validates that all required fields are complete, confirms the listing details, and publishes it with escrow enabled as the default payment method. The system also makes the listing searchable by category and keywords.
+
+- **Execution Context**  
+  The student is busy with clinical rotations and wants to sell quickly and securely, making sure the listing is visible to buyers who need those books while avoiding wasted time with unreliable leads.
 
 XXXXXXXXXX.
 
