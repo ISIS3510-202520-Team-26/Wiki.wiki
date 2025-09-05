@@ -293,11 +293,16 @@ The platform delivers fair prices and safer transactions for buyers through escr
 **Rationale:** This question integrates multiple perspectives—technical usage metrics, adoption of new features, and business outcomes. By exploring the relationship between time spent on searches and the uptake of a new category, it enables the identification of friction points in the user journey and quantifies their financial consequences. The insights can support strategic decisions such as redesigning the search experience, investing in targeted promotions, or prioritizing feature enhancements that maximize both usability and revenue growth.
 
 ### BQ 5.2
-*Author: XXXXXXX*
+*Author: Sebastian Alberto Umaña Peinado*
 
-**Question:** "XXXXXX"
+**Question:** "How does user trust-measured through completed escrow transactions without disputes (Type 1)-influence the continued use of the price-suggestion tool (Type 3), and can these trust signals be leveraged to attract partnerships with campus services like repair shops or insurance providers (Type 4)?"
 
-**Rationale:** XXXXXX
+**Rationale:** This is a Type* question because it integrates three perspectives:
+Type 1 (telemetry): transaction success and dispute rates as raw reliability data.
+Type 3 (features analysis): adoption of the price-suggestion tool as a feature that reduces friction and uncertainty.
+Type 4 (benefits from data): using aggregated trust signals to negotiate partnerships or sponsorships.
+By combining these views, the question explores not only how platform trust shapes feature adoption but also how trust can become a monetizable asset, reinforcing both user experience and revenue potential.
+
 
 </details>
 <details>
