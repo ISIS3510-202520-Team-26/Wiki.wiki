@@ -309,8 +309,9 @@ By combining these views, the question explores not only how platform trust shap
 <details>
 <summary><h1> VD Map </h1></summary>
 <be>
+*author: Carlos Casadiego*
 
-![VD-MAP drawio]()
+![VD-MAP drawio](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/VDMAP2.png)
 
 </details>
 <details>
