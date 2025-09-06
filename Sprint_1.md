@@ -419,7 +419,7 @@ Execution Context: The seller is on the “Offers” screen of the mobile app, w
 
 
 ## FS 10
-*Author: Sebastián Alberto Umaña Peinado*
+*Author: Carlos Casadiego*
 
 - **User Action:**  
   After an escrowed sale is delivered and confirmed, the buyer taps **“View Post-Purchase Options”** to explore campus partner services (e.g., repair discount or device insurance).
@@ -521,7 +521,7 @@ Execution Context: The seller is on the “Offers” screen of the mobile app, w
 
 
 ## QS 10
-| *Author: Juan Andrés Eslava Tovar* | QS 10 |
+| *Author: Carlos Casadiego* | QS 10 |
 |------------------------------------|-------|
 | **Scenario Name** | Dispute Auditability & Moderator Trace |
 | **Quality Attributes** | Auditability, Traceability, Reliability, Compliance |
