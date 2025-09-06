@@ -309,7 +309,7 @@ By combining these views, the question explores not only how platform trust shap
 <details>
 <summary><h1> VD Map </h1></summary>
 <be>
-*author: Carlos Casadiego*
+*Author: Carlos Casadiego*
 
 ![VD-MAP drawio](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/VDMAP2.png)
 
@@ -406,14 +406,29 @@ Execution Context: The seller is on the “Offers” screen of the mobile app, w
 - Execution Context: The buyer is on the “Order Details” screen, within the protected period, using mobile data off-campus but still under the marketplace’s student-only environment and policies.
 
 ## FS 9
-*Author: XXXXXXX*
+*Author: Carlos Casadiego*
 
-XXXXXXXX.
+- **User Action:**  
+  The seller enables the **Price-Suggestion** option while creating a listing for a used phone, reviews the suggested price band, and chooses “Apply suggested price.”
+
+- **System Response:**  
+  The system computes a suggested price range from recent campus sales and active comps, pre-fills the listing price, tags the listing as “Fair Price,” and stores a feature-usage event linked to the listing for later analytics.
+
+- **Execution Context:**  
+  A first-time seller on the **Create Listing** screen, connected over mobile data, looking to sell quickly with minimal guesswork.
+
 
 ## FS 10
-*Author: XXXXXXXX*
+*Author: Sebastián Alberto Umaña Peinado*
 
-XXXXXXXXXX.
+- **User Action:**  
+  After an escrowed sale is delivered and confirmed, the buyer taps **“View Post-Purchase Options”** to explore campus partner services (e.g., repair discount or device insurance).
+
+- **System Response:**  
+  The system checks that the transaction completed without dispute, generates a **time-boxed partner voucher** (single-use code), and shows partner offers tailored to the item’s category. The voucher and redemption status are recorded and attached to the order.
+
+- **Execution Context:**  
+  The buyer is on the **Order Details** screen, within 72 hours of delivery, with push notifications enabled and a verified student account.
 
 
 </details>
@@ -496,22 +511,23 @@ XXXXXXXXXX.
 
 
 ## QS 9
-| *Author: XXXXX* | QS 10 |
-|--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| *Author: Carlos Casadiego* | QS 9 |
+|---------------------------|------|
+| **Scenario Name** | Offline Pickup Verification (Graceful Sync) |
+| **Quality Attributes** | Availability, Resilience, Security, Consistency |
+| **App Status and Context** | Buyer and seller meet to complete delivery using QR/PIN verification; cellular coverage is poor at the pickup spot. |
+| **Changes in the Context** | Either device loses connectivity at the moment of scanning/confirming. |
+| **System Reaction** | The app supports **offline-signed tokens** for QR/PIN (short-lived, device-bound). It records the proof locally, surfaces a clear “Pending sync” state, and **reconciles** with the backend once connectivity returns. If conflicting submissions appear, the backend applies **single-writer rules** and timestamps to decide the canonical outcome, keeping the escrow state consistent and auditable. |
+
 
 ## QS 10
-| *Author: XXXXX* | QS 10 |
-|--------------------|------|
-| Scenario Name | |
-| Quality Attributes |  |
-| App Status and Context |  |
-| Changes in the Context |  |
-| System Reaction |   |
+| *Author: Juan Andrés Eslava Tovar* | QS 10 |
+|------------------------------------|-------|
+| **Scenario Name** | Dispute Auditability & Moderator Trace |
+| **Quality Attributes** | Auditability, Traceability, Reliability, Compliance |
+| **App Status and Context** | A dispute is opened on an escrowed order; moderators must review evidence and actions. |
+| **Changes in the Context** | Either party challenges the decision and requests a review of the full case history. |
+| **System Reaction** | The platform maintains an **append-only event log** (listing edits, chat messages, offers, verifications, payouts) with **tamper-evident hashes** and clock synchronization. The moderator console can **export a case timeline** (events, media hashes, policy tags) in one click; users see a redacted, privacy-safe summary ensuring decisions are reproducible and defensible. |
 
 </details>
 
