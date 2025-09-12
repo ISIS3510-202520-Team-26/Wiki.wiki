@@ -6,3 +6,4 @@
 * [MS3 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/S1_MS3)
 * [MS4 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/S1_MS4)
 * [Sprint 1 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Sprint_1)
+* [MS6 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/S1_MS6)
