@@ -7,3 +7,12 @@ Smart features generate value by **enhancing efficiency and decision-making**. T
 ## How do the CAS features help me to generate value?  
 
 CAS (Customer/Client/Cloud Application Services, depending on context) features generate value by **streamlining workflows and ensuring seamless service delivery**. They often integrate data from multiple sources, improve collaboration, and provide secure, scalable access to tools and information. This allows businesses to adapt quickly to market changes, improve service quality, and reduce operational risks. CAS features also enhance trust and compliance, which translates into long-term value through stronger client relationships and sustainable growth.  
+
+---
+
+# 2.  Apply UI/UX aspects to the **NATIVE** prototype
+
+### Team’s native prototypes
+
+* **Kotlin:** [https://github.com/ISIS3510-202520-Team-26/TechMarketPlace-Kotlin](https://github.com/ISIS3510-202520-Team-26/TechMarketPlace-Kotlin)
+* **Flutter:** [https://github.com/ISIS3510-202520-Team-26/TechMarketPlace-Flutter](https://github.com/ISIS3510-202520-Team-26/TechMarketPlace-Flutter)
