@@ -3,16 +3,13 @@
 ## 1. Business Questions (BQs) Implemented
 
 Below are the BQs we committed to implement this sprint (must align with Sprint-1, with any changes noted).  
-| BQ ID | Question | Type | Rationale / Notes (if changed) |
-|---|---|---|---|
-| BQ 1.1 | Number of new listings per day, by category | Type 1 | Telemetry: count of `listing_create` events |
-| BQ 2.2 | Which filters are used most often by users | Type 2 | Logs filter interaction; helps optimize search UI |
-| BQ 3.4 | Use of price-suggestion tool vs time to sell | Type 3 | Measure adoption and effect |
-| BQ 4.1 | Most demanded brands / categories | Type 4 | Aggregated trend, useful for partnerships |
-| BQ 5.1 | Search duration ↔ adoption of new category ↔ revenue | Type 5 | Correlative insight across usage and revenue |
 
-_If any BQ was changed from Sprint-1, note that below:_  
-> * e.g. We originally had BQ 2.1 “dropoff in checkout” but replaced it with 2.2 after feedback.
+| BQ ID | Question | Type | Rationale / Notes |
+|---|---|---|---|
+| BQ 1.1 | Number of new listings per day, by category | Type 1 | Telemetry: count `listing_create` events grouped by category and date |
+| BQ 2.2 | Which filters are used most frequently | Type 2 | Log filter actions; helps prioritize the filter UI most used |
+| BQ 4.1 | Most demanded brands / categories | Type 4 | Based on user views / favorites, gives trend data for partnerships |
+| BQ 3.4 | Price-suggestion usage vs time to sell | Type 3 | Track usage and later correlate with how fast listings sell |
 
 ---
 
@@ -61,18 +58,17 @@ Client apps log events → Firebase Analytics → BigQuery export → Dashboard 
 
 ---
 
-## 4. Features Implemented (IF)
+## Implemented Features (IF)
 
-This sprint we implemented the following features:
+In this sprint, we implemented the following key features:
 
-- Authentication: Google Sign-In + Email/Password  
-- Listings CRUD (Create, Read, Update, Delete) using Firestore  
-- Photo upload (picker → Firebase Storage → store URL)  
-- Search & filter functionality (queries with price, category, condition)  
-- Location / pickup suggestion (using phone location API)  
-- Price suggestion view / apply (basic client logic)  
-- Analytics instrumentation (logging events for BQs)  
-- Notification setup (FCM skeleton / push alerts)  
+- **Authentication**: Google Sign-In + Email/Password flows  
+- **Listings CRUD using Firestore**: creation, viewing, editing, deletion of listings (replacing FakeDB)  
+- **Photo Upload**: pick image via Photo Picker, upload to Firebase Storage, store URL in Firestore  
+- **Search & Filter**: filter listings by price, category, condition  
+- **Price Suggestion**: a UI in “Create Listing” that shows a suggested price range (client side)  
+- **Analytics Instrumentation**: logging events needed for our BQs (e.g. `listing_create`, `filter_apply`, `listing_view`, `price_suggestion_view/apply`)  
+- **Core Views / Screens**: listing list, listing detail, create listing, filter UI, auth screens  
 
 ---
 
