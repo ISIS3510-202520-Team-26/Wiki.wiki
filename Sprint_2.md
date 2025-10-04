@@ -15,8 +15,8 @@ Below are the BQs we committed to implement this sprint (must align with Sprint-
 
 ## 2. Analytics Pipeline (AP)
 
-**Architecture / Flow Diagram**  
-*(Insert image or embed diagram here)*  
+
+
 
 **Description / Flow**  
 Client apps log events → Firebase Analytics → BigQuery export → Dashboard & SQL queries for BQ answers.
