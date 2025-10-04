@@ -10,3 +10,4 @@
 ## Sprint 2
 * [MS6 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/S1_MS6)
 * [MS7 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/MS7-Deliverable)
+* [Sprint 2 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Sprint_2)
