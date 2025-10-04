@@ -35,7 +35,7 @@ Client apps log events → Firebase Analytics → BigQuery export → Dashboard 
 ## 3. Architectural Design (AD)
 
 ### Diagram  
-![Architecture](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/architecture.png)
+![Architecture](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/architecture.svg)
 
 
 
