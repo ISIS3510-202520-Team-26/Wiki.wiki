@@ -34,27 +34,54 @@ Client apps log events → Firebase Analytics → BigQuery export → Dashboard 
 
 ## 3. Architectural Design (AD)
 
-**High-Level Architecture Diagram**  
-*(Insert or link diagram: containers & components: UI layer, ViewModels, Repositories, Firebase services, Analytics, etc.)*
+### Diagram  
+_Use your diagram here (e.g. exported PNG, SVG, or embed Graphviz)._
 
-**Layers & Patterns**  
-- **UI / Composable layer**: receives state, emits user events  
-- **ViewModel layer**: holds UI state, handles events, calls use cases / repository  
-- **Repository / Data layer**: abstracts Firestore & Storage interactions  
-- **Domain / Use Cases (optional)**: for business logic that combines data operations  
-- **Analytics / Logging module**: wrapper to log events via Firebase Analytics  
-- **Firebase / External Services**: Auth, Firestore, Storage, Analytics, FCM
+### Layers & Components  
 
-**Key design decisions & rationale**  
-- We choose MVVM + Repository because it separates UI from data logic, increases testability  
-- We abstract Firestore behind repository so later we can swap or mock for tests / local caching  
-- Use unidirectional data flow in Compose (state down, events up) to keep UI predictable :contentReference[oaicite:0]{index=0}  
-- Analytics as a module or helper injected (or accessed via service) so you avoid sprinkling `logEvent` everywhere blindly  
-- Sequence flows:  
- • Create Listing: Photo picker → upload to Storage → get URL → write document in Firestore → emit `listing_create` event  
- • Filter / Search: UI sends filter event → ViewModel calls repository query → updates list state → log `filter_apply`  
- • Analytics pipeline: event routing to Firebase & BigQuery, ensuring event naming consistency  
- • Guarding routing / feature toggles if needed  
+Below is how our app is structured, with clear separation of concerns and roles:
+
+| Layer / Component | Responsibility | Dependencies / Calls | Rationale |
+|---|---|---|---|
+| **UI / Composables** | Display state, capture user interactions, present data | Observes ViewModel | Keeps UI dumb, no business logic in UI |
+| **ViewModel(s)** | Handles UI events, validates input, holds UI state, invokes domain logic, logs analytics | Uses UseCases or Repositories, calls Analytics / Logging | Central coordinator between UI and domain/data; lifecycle aware |
+| **Use Cases / Domain Logic** | Encapsulates business rules (e.g. create listing, filter listings) | Uses Repository interfaces | Decouples business logic from data access; testable and modular |
+| **Repository / Data Layer** | Implements data operations: Firestore queries, image upload in Storage, Auth operations, FCM triggering | Calls Firestore, Storage, Auth, FCM | Abstracts persistence & external services, so upper layers aren’t tied to Firebase APIs |
+| **Firebase Auth** | Manage user sign-in, verification, credentials | Used by Repository | External service for authentication |
+| **Firestore** | Store domain data: listings, users, favorites | Accessed by Repository | Central persistence backend |
+| **Firebase Storage** | Store media (images) uploaded by users | Accessed by Repository | Backend for image / file upload |
+| **Analytics / Logging Module** | Central wrapper around Firebase Analytics for logging events | Called from ViewModel, Repository | Ensures consistent event naming, isolation of logging logic |
+| **FCM / Notifications** | Push notification service (price-drop alerts, saved item updates) | Triggered via Repository or backend | External push mechanism to inform users |
+
+### Design Patterns, DTO / VO & Mapping  
+
+We adopt standard patterns from Refactoring.Guru’s catalog (and canonical architecture design) to ensure our codebase is maintainable, clear, and extensible:
+
+- **Repository pattern** — hide data source details behind interfaces so that upper layers (domain / UI) do not depend directly on Firebase implementations.  
+- **Adapter / Mapper** — used to convert between Firestore document representations (raw maps) and internal models (DTOs or domain objects). This decouples schema changes from domain logic.  
+- **Data Transfer Object (DTO)** — lightweight objects carrying data between layers (e.g. Firestore → DTO → Domain model). This ensures separation of persistence schema from domain logic. (Refactoring.Guru / Interface Refactoring: Introduce DTO) :contentReference[oaicite:0]{index=0}  
+- **Value Object (VO)** — immutable types for domain concepts (e.g. `PriceRange`, `Specs`, `Condition`) encapsulating validation and invariants.  
+- **Singleton** — for analytics / logging manager to guarantee a single consistent instance across the app.  
+- **Strategy pattern** — for filter logic (e.g. different filtering algorithms for price, condition, brand) to be interchangeable. (Refactoring.Guru – Strategy) :contentReference[oaicite:1]{index=1}  
+- **Observer / Listener pattern** — Firestore listeners or LiveData / StateFlow allow the UI to observe changes in data and react.  
+- **Facade** — you may wrap combined Firebase operations in a simplified interface (e.g. `FirebaseFacade`) to reduce complexity in the repository or use-case.
+
+**Mapping / DTO flow:**  
+1. Firestore returns a document (map / JSON).  
+2. Repository uses a **mapper / adapter** to convert map → DTO.  
+3. DTO is then converted into domain model (VO / entity) used by use-cases / UI.  
+4. When writing, the reverse happens: domain → DTO → map for Firestore.
+
+This structure ensures you can evolve your persistence layer without leaking changes into domain / UI.
+
+### Rationale & Trade-offs  
+
+- We adopt a **layered / clean architecture** so that UI, domain logic, and data access remain decoupled, aiding maintainability and testability.  
+- Adding **DTO / Mapper** adds boilerplate, but protects you from schema changes and coupling.  
+- Use of **Value Objects** helps enforce domain correctness (e.g. price ranges valid) and immutability.  
+- Logging through a centralized **Analytics module** avoids scattering `logEvent` calls everywhere, making event naming consistent and easier to evolve.  
+- We accept some complexity overhead (extra layers, mapping functions) in favor of scalability, testability, and clear separation of concerns.  
+- Some patterns (Strategy, Facade) are optional but provide flexibility for future enhancements.
 
 ---
 
