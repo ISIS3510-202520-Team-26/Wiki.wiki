@@ -35,43 +35,10 @@ Client apps log events → Firebase Analytics → BigQuery export → Dashboard 
 ## 3. Architectural Design (AD)
 
 ### Diagram  
-_Use your diagram here (e.g. exported PNG, SVG, or embed Graphviz)._
+!Architecture](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/architecture.png)
 
 
-```dot
-digraph Architecture {
-  rankdir = LR;
-  splines = polyline;
-  nodesep = 1.5;
-  ranksep = 2.0;
 
-  node [shape=box, style=filled, fillcolor=lightgrey, fontname="Arial", fontsize=12];
-  edge [labelfontname="Arial", labelfontsize=10, labelfloat=true];
-
-  UI [label="UI / Composables"];
-  VM [label="ViewModel(s)"];
-  UseCase [label="UseCase / Domain Logic"];
-  Repo [label="Repository / Data Layer"];
-  Auth [label="Firebase Auth"];
-  Firestore [label="Firestore (Listings, Users)"];
-  Storage [label="Firebase Storage (Images)"];
-  Analytics [label="Analytics / Logging Module"];
-  FCM [label="FCM / Notifications"];
-
-  UI -> VM;
-  VM -> UseCase;
-  UseCase -> Repo;
-  Repo -> Firestore;
-  Repo -> Storage;
-  Repo -> Auth;
-  Repo -> FCM;
-  
-  VM -> Analytics;
-  Repo -> Analytics;
-
-  FCM -> UI;
-}
-```
 ### Layers & Components  
 
 Below is how our app is structured, with clear separation of concerns and roles:
