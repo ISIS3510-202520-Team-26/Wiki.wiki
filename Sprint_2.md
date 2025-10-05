@@ -39,9 +39,7 @@ Client apps log events → Firebase Analytics → BigQuery export → Dashboard 
 
 
 
-### Layers & Components  
-
-Below is how our app is structured, with clear separation of concerns and roles:
+### Layers & Components
 
 | Layer / Component | Responsibility | Dependencies / Calls | Rationale |
 |---|---|---|---|
@@ -55,9 +53,7 @@ Below is how our app is structured, with clear separation of concerns and roles:
 | **Analytics / Logging Module** | Central wrapper around Firebase Analytics for logging events | Called from ViewModel, Repository | Ensures consistent event naming, isolation of logging logic |
 | **FCM / Notifications** | Push notification service (price-drop alerts, saved item updates) | Triggered via Repository or backend | External push mechanism to inform users |
 
-### Design Patterns, DTO / VO & Mapping  
-
-We adopt standard patterns from Refactoring.Guru’s catalog (and canonical architecture design) to ensure our codebase is maintainable, clear, and extensible:
+### Design Patterns, DTO / VO & Mapping
 
 - **Repository pattern** — hide data source details behind interfaces so that upper layers (domain / UI) do not depend directly on Firebase implementations.  
 - **Adapter / Mapper** — used to convert between Firestore document representations (raw maps) and internal models (DTOs or domain objects). This decouples schema changes from domain logic.  
