@@ -18,19 +18,52 @@
 
 ---
 
-## 3. Eventual Connectivity Strategy  
+## 3. Eventual Connectivity Strategy
+
 ### 3.1 Overview  
-Brief description of how the app handles connectivity issues (offline, reconnection, sync).  
-### 3.2 Feature-by-Feature Behavior  
-| Feature | Connectivity Scenario | Behavior (Offline / Retry / Sync) |
-|---------|----------------------|----------------------------------|
-| [Feature] | [e.g., Create Listing] | Description of offline flow, queue, sync logic |
-| … | … | … |
+We adopt an *eventual connectivity / offline-first* strategy across the app so that critical operations remain usable when network conditions are poor or unavailable. The key goals are:  
+- The app remains responsive and functional (reads from local storage) even without connectivity.  
+- Writes or actions that require network are queued or retried once connectivity is restored.  
+- Users are kept informed of connectivity status and sync progress, ensuring trust and clarity.  
+
+### 3.2 Feature-by-Feature Behaviour  
+| Feature | Connectivity Scenario | Behaviour (Offline / Retry / Sync) |
+|---------|----------------------|-----------------------------------|
+| Login | Network unavailable or slow | Timeout after ~10-15 s, disable button, allow up to 3 retries with exponential back-off; local storage only remembers email/not token. |
+| Home / Feed (listing list) | Offline or stale network | Show cached data immediately (from local storage), then if network is available and TTL expired fetch fresh data in background, update cache & UI (“pull-to-refresh” enabled). |
+| Detail of product | First fetch succeeded, then offline | Use last cached copy (`detail_{listing_id}.json`) offline; when connectivity restored or user manually refreshes, fetch latest and re-write cache. |
+| Create Listing (form) | Network fails during submission | Save draft locally (room/SQLite), mark status (editing → pending_upload), enqueue upload in background once network returns, retry with back-off; show user status indicator. |
+| Upload Images | Network unavailable or interrupted | Store image files locally (UUID, status), queue upload background; allow manual retry, re-resume when app returns to foreground or network restored. |
+| App Launch / Prefetch | Network absent or limited | Check `last_sync_ts`; if TTL expired and network present, prefetch feed/details in background; if offline, skip and rely on cached data to avoid blocking UI. |
+
 ### 3.3 Architectural Approach  
-- Explanation of pattern used (e.g., Outbox, Retry Back-off, Listener for connectivity)  
-- Diagram: (add image link here)  
+**Pattern Summary**  
+We follow an offline-first architecture: the local data source is the canonical source of truth for reads, while the remote network source is synchronised when connectivity allows. :contentReference[oaicite:0]{index=0}  
+
+**Flow Diagram**  
+*(Add image here, e.g., `images/connectivity_flow.png`)*  
+```
+UI → ViewModel → UseCase → Repository
+                   ├─ Local Data Source (Room/Files)
+                   └─ Network Data Source (REST API)
+```
+**Key Components & Logic**  
+- **Connectivity Monitor**: Observes network state and triggers pending queue when online.  
+- **Outbox / Pending Queue**: Data or actions that failed due to connectivity are enqueued locally until network is available.  
+- **Retry Mechanism**: Uses exponential back-off for retries (e.g., 2s, 4s, 8s…) with max limit.  
+- **Repository Abstraction**: Upper layers always interact via repository, not directly with network; local + network sources hidden behind repository. :contentReference[oaicite:1]{index=1}  
+- **Conflict / Sync Handling**: When network returns, syncing updates local DB and UI; if conflicts occur, versioning or idempotency keys ensure consistency.  
+
+**Our Implementation Highlights**  
+- For *Login*: only “email” stored locally; login network call times out at ~10-15 s, UI disables button after repeated failures.  
+- For *Create Listing* & *Image Upload*: drafts and image files stored locally with statuses, WorkManager (Android) or background tasks (Flutter) enqueue and trigger when network returns.  
+- For *Feed / Detail*: cached content is shown, TTL logic triggers background refresh; user sees “Showing offline data” indicator when offline.  
+
 ### 3.4 Trade-offs and UX Notes  
-Short discussion on trade-offs (data freshness vs availability), user feedback, and how UX handles connectivity states.
+- **Availability vs Freshness**: Prioritising offline reads ensures the app stays usable, but it may show stale data until sync occurs.  
+- **Complexity vs Simplicity**: Queue/outbox and sync logic increase complexity, but given intermittent connectivity on campus WiFi / mobile data, the investment improves UX.  
+- **User Feedback**: Explicit UI indicators (e.g., “You are offline”, “Sync pending”, “Last updated”) help maintain trust and reduce confusion.  
+- **Battery / Data Use**: Background sync is constrained (e.g., only on WiFi/charging) to minimise battery drain and unfair data usage.  
 
 ---
 
