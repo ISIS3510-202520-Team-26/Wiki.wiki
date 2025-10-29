@@ -1,10 +1,4 @@
 # Sprint 3 – Wiki  
-**Project:** [Project Name]  
-**Team:** [Group X]  
-**Platform:** [Android / iOS / Flutter]  
-**Sprint Duration:** [Start Date] → [End Date]  
-**Deliverable Date:** November 1, 2025  
-**Team Members:** [Name1, Name2, …]
 
 ---
 
