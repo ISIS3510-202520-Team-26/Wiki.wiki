@@ -67,19 +67,66 @@ UI → ViewModel → UseCase → Repository
 
 ---
 
-## 4. Local Storage Strategy  
+## 4. Local Storage Strategy
+
 ### 4.1 Data Stored Locally  
-- List of data types (drafts, user prefs, queued actions, cached entities)  
+We persist local data to ensure the app remains functional under poor or no connectivity and to support queued operations for eventual sync. Key categories:  
+- **User preferences**: e.g., remembered email, user-settings toggles.  
+- **Draft entities**: e.g., a listing being created (`draft_id`, field values, status editing/pending_upload/sent).  
+- **Persisted content**: last fetched product/ listing detail, feed lists, image files stored locally for offline viewing.  
+- **Pending operations / Outbox**: records of user actions initiated offline or failed due to connectivity (e.g., “create listing”, “upload image”) queued for retry.  
+- **Metadata**: timestamps for `last_sync_ts`, status flags, versioning fields for conflict resolution.
+
 ### 4.2 Technology & Implementation  
-- Specify technology used (Room/SQLite, DataStore, SharedPreferences, CoreData, Files)  
-- Example pseudocode or code snippet  
+- On Android (Kotlin): we use **Room/SQLite** for structured relational data (drafts, outbox queue, metadata) and **DataStore / SharedPreferences** for lightweight key-value pairs (remembered email, flags).  
+- On Flutter: (if applicable) we use **sqflite / hive** for structured data, and **shared_preferences** for simple key-values.  
+- Example pseudocode (Kotlin):
+
+  ```kotlin
+  @Entity(tableName = "listing_draft")
+  data class ListingDraft(
+    @PrimaryKey val draftId: String,
+    val fieldsJson: String,
+    val status: UploadStatus,
+    val createdAt: Long
+  )
+
+  suspend fun saveDraft(draft: ListingDraft) {
+    listingDraftDao.insert(draft)
+  }
+
+  fun loadDrafts(): Flow<List<ListingDraft>> = 
+    listingDraftDao.getAll()
+  ```
+- Example snippet for outbox (`pending_operations` table):
+
+  ```kotlin
+  @Entity(tableName = "pending_op")
+  data class PendingOperation(
+    @PrimaryKey val opId: String,
+    val type: OperationType,
+    val payloadJson: String,
+    val retryCount: Int,
+    val nextAttemptAt: Long
+  )
+  ```
+
 ### 4.3 Lifecycle & Sync  
-- When data is written, when is it deleted/synced  
-- Conditions (app close, network, time)  
+- When a user begins a “create listing” flow, we autosave draft data locally every few seconds or on component focus loss.  
+- If the user submits the listing and the network fails or times out, the listing is marked `pending_upload` and added to the outbox queue.  
+- When connectivity is restored (per connectivity monitor) or at background sync trigger, the repository drains the queue:  
+  - retrieve pending operations, execute network calls, update the local DB status on success/failure.  
+  - On success: mark the draft as “sent” and remove pending op; on failure: increment retryCount and compute back-off nextAttemptAt.  
+- For persisted content (feed, detail): after successful network fetch, write the data into local storage (Room or JSON-file) and update `last_sync_ts`. On app launch or on view creation, we load local data first, then check if TTL expired to decide fetch.  
+- Cleanup: once uploads succeed and are confirmed, we remove local draft objects; optionally run periodic cleaning of stale drafts older than X days.
+
 ### 4.4 Feature Examples  
-| Feature | Local Storage Behavior |
+| Feature | Local Storage Behaviour |
 |---------|------------------------|
-| [Feature] | Description of local storage logic |
+| Login | Store only the user’s email (if “Remember email” is checked); do *not* store tokens or sensitive credentials locally to minimise risk. |
+| Create Listing | Autosave form fields to `listing_draft` table every 3-5 seconds or on losing focus; on submit, create `PendingOperation` in `pending_op` table if offline/failure. |
+| Upload Images | Store image files locally (with `image_id`, `draft_id`, `local_path`, `status`) and map in DB table; queued upload is triggered later. |
+| Feed / Home List | Store the fetched list in local DB or file (e.g., `feed_cache.json` or Room table) and `last_sync_ts`; display immediately on startup from local before network. |
 
 ---
 
