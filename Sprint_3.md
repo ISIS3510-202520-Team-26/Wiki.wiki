@@ -108,13 +108,6 @@ UI → ViewModel → UseCase → Repository
 |---------|------------------------------|
 | [Feature] | Description of background threads, cancellation, UI thread interaction |
 
----
-
-## 7. Cross-Team Knowledge  
-For each team member (other than yourself), write one short paragraph describing how you understand their strategy (storage, caching, concurrency, or connectivity).  
-- **Member A**: …  
-- **Member B**: …  
-- …
 
 ---
 
@@ -145,18 +138,6 @@ Embed new architecture diagram (link to image)
 | [BUG-001] | … | Fixed / Work-around |
 | … | … | … |
 > *Note: Each bug found may deduct 0.3 points — ensure you document them.*
-
----
-
-## 10. Git Flow & Team Collaboration Evidence  
-### 10.1 Version Control Process  
-- Description of branch naming (feature/, develop, main), pull requests, squash & merge  
-### 10.2 Issue / Milestone Tracking  
-- Screenshots or links to Kanban board, issues closed  
-### 10.3 Commits & Contributions  
-- Summary of contributions per team member (commits count, features worked on)  
-### 10.4 Team Competences  
-- Summary of usage of repository tools per individual and overall team (milestones, board, merge strategy)  
 
 ---
 
