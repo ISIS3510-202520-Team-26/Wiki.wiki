@@ -15,7 +15,7 @@ Below are the BQs we committed to implement this sprint (must align with Sprint-
 
 ## 2. Analytics Pipeline (AP)
 
-![Analytics Pipeline](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/analytics_pipeline.png)
+![Analytics Pipeline](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/ap%20mov.jpg)
 
 
 **Description / Flow**  
