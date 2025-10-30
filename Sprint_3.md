@@ -130,17 +130,51 @@ We persist local data to ensure the app remains functional under poor or no conn
 
 ---
 
-## 5. Caching Strategy  
+## 5. Caching Strategy
+
 ### 5.1 Cache Scope  
-- What is cached (listings, images, details) and why  
+We implement caching to improve performance, reduce network usage, and ensure a responsive user experience even under poor connectivity. The cache covers data such as:  
+- Listing feed results (list of items) to enable fast display and offline browsing.  
+- Listing/ product detail data to allow quick detail view and offline access.  
+- Images and thumbnails, stored locally to avoid re-download and support instant display.  
+- Metadata about last fetch timestamps (for TTL checks) and cache source tags (cache vs network).
+
 ### 5.2 Invalidation & TTL  
-- TTL values, invalidation triggers (manual refresh, new data)  
+- Each cached item has a time-to-live (TTL) policy. For example: feed data TTL = 15-60 minutes; detail data TTL = 24 hours.  
+- Cache is invalidated or refreshed when:  
+  - The user initiates a manual “Refresh” (pull-to-refresh).  
+  - The TTL has expired and a network fetch succeeds.  
+  - An explicit update event occurs (e.g., new listing created, forced refresh).  
+- For image caches or thumbnail storage we enforce a size-limit (e.g., max 100 MB) and apply LRU (least-recently-used) eviction.  
+- Offline mode displays cached data, but indicates “Showing offline­/cached data” to the user so they understand freshness may be limited.
+
 ### 5.3 Architecture  
-- Diagram or description: UI ↔ Cache Layer ↔ Network Layer  
+We introduce a dedicated **Cache Layer** between the UI and data sources:
+
+```
+UI → ViewModel → UseCase → Repository
+                             ├─ Cache Layer (local storage / in-memory)
+                             └─ Network Data Source (REST API)
+```
+On fetch requests:  
+1. Repository checks Cache Layer first.  
+2. If valid cached data exists (TTL not expired): return it immediately and label source = “cache”.  
+3. If network is available and either TTL expired or manual refresh triggered: fetch from network, update cache, then return fresh data (source = “network”).  
+4. UI reflects data source (shows “Updated just now” or “Showing cached data”).
+
 ### 5.4 Feature Examples  
-| Feature | Cache Behavior | TTL / Conditions |
-|---------|---------------|------------------|
-| [Feature] | … | … |
+| Feature | Cache Behaviour | TTL / Conditions |
+|---------|-----------------|------------------|
+| Home / Feed (listing list) | On opening, display cached feed results instantly then trigger fetch in background if TTL expired. | TTL = 15–60 minutes; invalidation on pull-to-refresh. |
+| Detail of product | After first successful fetch, store `detail_{listing_id}.json` locally; use offline copy if no network; allow manual refresh. | TTL = 24 hours; invalidation on user “Refresh” or significant change. |
+| Images / Thumbnails | Cache image files (miniatures) and load from cache when available; only redownload if missing or cache evicted. | Size limit approx. 100 MB; LRU eviction; TTL for thumbnails = 24 h for validity flag. |
+
+### 5.5 Rationale & Trade-offs  
+- **Performance vs Freshness**: Fast access via cache improves UX, but data may be stale; TTL ensures a balance.  
+- **Network Load & Battery**: Avoids unnecessary downloads, especially on mobile data; caching reduces repeated network requests.  
+- **Complexity vs Benefit**: Implementing caching layer adds logic, invalidation, eviction policies—but yields measurable performance gains and offline usability.  
+- **Storage Constraints**: Cache takes device space; size limits/eviction policies prevent uncontrolled growth.  
+- **User Trust**: By showing indicators (e.g., “Cached data”) the app keeps user informed and avoids hidden stale-data problems.
 
 ---
 
