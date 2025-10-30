@@ -38,7 +38,7 @@ We adopt an *eventual connectivity / offline-first* strategy across the app so t
 
 ### 3.3 Architectural Approach  
 **Pattern Summary**  
-We follow an offline-first architecture: the local data source is the canonical source of truth for reads, while the remote network source is synchronised when connectivity allows. :contentReference[oaicite:0]{index=0}  
+We follow an offline-first architecture: the local data source is the canonical source of truth for reads, while the remote network source is synchronised when connectivity allows. 
 
 **Flow Diagram**  
 ![Eventual Connectivity Diagram](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/eventual_conn_diagram.png)  
@@ -51,7 +51,7 @@ UI → ViewModel → UseCase → Repository
 - **Connectivity Monitor**: Observes network state and triggers pending queue when online.  
 - **Outbox / Pending Queue**: Data or actions that failed due to connectivity are enqueued locally until network is available.  
 - **Retry Mechanism**: Uses exponential back-off for retries (e.g., 2s, 4s, 8s…) with max limit.  
-- **Repository Abstraction**: Upper layers always interact via repository, not directly with network; local + network sources hidden behind repository. :contentReference[oaicite:1]{index=1}  
+- **Repository Abstraction**: Upper layers always interact via repository, not directly with network; local + network sources hidden behind repository. 
 - **Conflict / Sync Handling**: When network returns, syncing updates local DB and UI; if conflicts occur, versioning or idempotency keys ensure consistency.  
 
 **Our Implementation Highlights**  
@@ -79,7 +79,7 @@ We persist local data to ensure the app remains functional under poor or no conn
 
 ### 4.2 Technology & Implementation  
 - On Android (Kotlin): we use **Room/SQLite** for structured relational data (drafts, outbox queue, metadata) and **DataStore / SharedPreferences** for lightweight key-value pairs (remembered email, flags).  
-- On Flutter: (if applicable) we use **sqflite / hive** for structured data, and **shared_preferences** for simple key-values.  
+- On Flutter: we use **sqflite / hive** for structured data, and **shared_preferences** for simple key-values.  
 - Example pseudocode (Kotlin):
 
   ```kotlin
@@ -189,11 +189,11 @@ Mobile applications must remain responsive while performing heavy tasks such as 
 
 ### 6.2 Implementation Details  
 **Technology Stack**  
-- For Android/Kotlin: We use **Kotlin Coroutines** (with structured concurrency) for asynchronous operations and background tasks. :contentReference[oaicite:0]{index=0}  
+- For Android/Kotlin: We use **Kotlin Coroutines** (with structured concurrency) for asynchronous operations and background tasks. 
 - For Flutter: We use **Dart `async/await`**, isolates for CPU-heavy work, and background tasks (e.g., `workmanager` plugin) for deferred operations.  
 - Key practices:  
-  - Use `viewModelScope.launch { … }` for UI-triggered coroutines, dispatching I/O tasks with `Dispatchers.IO`. :contentReference[oaicite:1]{index=1}  
-  - Use cancellation via job-scopes/coroutine scopes so tasks cancel when the lifecycle ends (e.g., ViewModel cleared). :contentReference[oaicite:2]{index=2}  
+  - Use `viewModelScope.launch { … }` for UI-triggered coroutines, dispatching I/O tasks with `Dispatchers.IO`. 
+  - Use cancellation via job-scopes/coroutine scopes so tasks cancel when the lifecycle ends (e.g., ViewModel cleared).  
   - Avoid blocking calls on the main thread; wrap compute intensive tasks in `withContext(Dispatchers.Default)` or isolate.  
   - For background scheduled tasks (sync, upload), use `WorkManager` (Android) or `background_fetch/workmanager` (Flutter) to execute work when constraints are met (e.g., network connectivity, charging).  
   - For queue/deferred operations (outbox pattern), a dedicated background worker drains the queue and handles retries in its own coroutine or isolate.
