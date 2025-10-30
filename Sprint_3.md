@@ -41,7 +41,7 @@ We adopt an *eventual connectivity / offline-first* strategy across the app so t
 We follow an offline-first architecture: the local data source is the canonical source of truth for reads, while the remote network source is synchronised when connectivity allows. :contentReference[oaicite:0]{index=0}  
 
 **Flow Diagram**  
-*(Add image here, e.g., `images/connectivity_flow.png`)*  
+![Eventual Connectivity Diagram](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/eventual_conn_diagram.png)  
 ```
 UI → ViewModel → UseCase → Repository
                    ├─ Local Data Source (Room/Files)
