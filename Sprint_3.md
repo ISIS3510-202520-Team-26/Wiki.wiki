@@ -231,7 +231,7 @@ fun uploadImages(draftId: String, imagePaths: List<String>) {
 - **Responsiveness vs Complexity**: Using coroutines/isolates keeps UI fluid but adds complexity such as cancellation, error propagation, concurrency control.  
 - **Parallelism vs Resource Usage**: Running multiple uploads in parallel improves throughput, but may increase battery / data usage; we limit concurrency and respect user connectivity conditions.  
 - **Lifecycle Safety**: Structured concurrency helps avoid tasks running after UI is destroyed (avoiding leaks/ANRs).  
-- **Testing & Debugging**: Concurrency introduces subtle bugs (data races, cancellation issues). We adopt best-practices (structured scopes, avoiding shared mutable state) to minimise risk. :contentReference[oaicite:3]{index=3}  
+- **Testing & Debugging**: Concurrency introduces subtle bugs (data races, cancellation issues). We adopt best-practices (structured scopes, avoiding shared mutable state) to minimise risk.  
 - **Resource Constraints**: On low-end devices, heavy concurrent tasks may degrade performance. We throttle background work, schedule for non-peak usage, and provide UX feedback (e.g., progress indicators, cancel option).
 
 ---
