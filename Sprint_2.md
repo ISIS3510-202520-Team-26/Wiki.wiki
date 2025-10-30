@@ -15,11 +15,11 @@ Below are the BQs we committed to implement this sprint (must align with Sprint-
 
 ## 2. Analytics Pipeline (AP)
 
-![Analytics Pipeline](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/ap%20mov.jpg)
+![Analytics Pipeline](https://github.com/ISIS3510-202520-Team-26/Wiki/blob/main/images/PP%20complet.png)
 
 
 **Description / Flow**  
-Client apps log events → Firebase Analytics → BigQuery export → Dashboard & SQL queries for BQ answers.
+La app móvil envía un evento por cada interacción del usuario al backend (FastAPI) con JWT. El backend valida, guarda los eventos en PostgreSQL y, en el mismo servicio, procesa agregados en tiempo casi real y por lotes. Luego expone métricas al front mediante endpoints REST y un stream (WebSocket/SSE) para dashboards en vivo. Todo el flujo es seguro, escalable y no bloquea la experiencia del usuario.
 
 **Event taxonomy (subset)**  
 | Event | Parameters / properties | Supports which BQ(s) |
