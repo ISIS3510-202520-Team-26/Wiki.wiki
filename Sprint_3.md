@@ -178,17 +178,61 @@ On fetch requests:
 
 ---
 
-## 6. Multi-Threading / Concurrency Strategy  
-### 6.1 Rationale  
-- Why concurrency is needed (heavy tasks, responsiveness)  
-### 6.2 Implementation Details  
-- Technology used (Coroutines, Executors, Isolates, Async/Await)  
-- Code snippet or pseudocode  
-### 6.3 Feature-by-Feature Application  
-| Feature | Threading / Concurrency Flow |
-|---------|------------------------------|
-| [Feature] | Description of background threads, cancellation, UI thread interaction |
+## 6. Multi-Threading / Concurrency Strategy
 
+### 6.1 Rationale  
+Mobile applications must remain responsive while performing heavy tasks such as network requests, image compression, file I/O, database operations, and sync jobs. Blocking the main thread leads to frozen UI and bad user experience. Therefore, concurrency mechanisms are essential to:  
+- Offload I/O-bound and compute-bound tasks away from the UI thread.  
+- Manage parallel operations (e.g., multiple image uploads, background sync) safely and efficiently.  
+- Avoid race conditions, memory leaks or lifecycle issues by using structured concurrency and proper task cancellation.  
+- Ensure data integrity and consistency when multiple operations may run in parallel (e.g., applying cached updates, draining outbox queue, handling offline-sync).  
+
+### 6.2 Implementation Details  
+**Technology Stack**  
+- For Android/Kotlin: We use **Kotlin Coroutines** (with structured concurrency) for asynchronous operations and background tasks. :contentReference[oaicite:0]{index=0}  
+- For Flutter: We use **Dart `async/await`**, isolates for CPU-heavy work, and background tasks (e.g., `workmanager` plugin) for deferred operations.  
+- Key practices:  
+  - Use `viewModelScope.launch { … }` for UI-triggered coroutines, dispatching I/O tasks with `Dispatchers.IO`. :contentReference[oaicite:1]{index=1}  
+  - Use cancellation via job-scopes/coroutine scopes so tasks cancel when the lifecycle ends (e.g., ViewModel cleared). :contentReference[oaicite:2]{index=2}  
+  - Avoid blocking calls on the main thread; wrap compute intensive tasks in `withContext(Dispatchers.Default)` or isolate.  
+  - For background scheduled tasks (sync, upload), use `WorkManager` (Android) or `background_fetch/workmanager` (Flutter) to execute work when constraints are met (e.g., network connectivity, charging).  
+  - For queue/deferred operations (outbox pattern), a dedicated background worker drains the queue and handles retries in its own coroutine or isolate.
+
+**Pseudocode Example (Kotlin):**
+```kotlin
+fun uploadImages(draftId: String, imagePaths: List<String>) {
+  viewModelScope.launch {
+    withContext(Dispatchers.IO) {
+      imagePaths.forEach { path ->
+        try {
+          compressImage(path)    // CPU-bound
+          val result = networkApi.uploadImage(path)
+          markUploadSuccess(path)
+        } catch(e: Exception) {
+          markUploadFailed(path)
+        }
+      }
+    }
+  }
+}
+```
+
+### 6.3 Feature-by-Feature Application  
+| Feature | Threading/Concurrency Flow |
+|---------|----------------------------|
+| Login | Network request launched in `Dispatchers.IO`; UI disables button while request is pending; if user leaves screen, job is cancelled. |
+| Home / Feed (listing list) | Load cached data first; then concurrently fetch fresh data in background launch without blocking UI; images fetched and decoded on `Dispatchers.IO`, updated on `Dispatchers.Main`. |
+| Detail of product | On open detail screen, launch coroutine reading local file/storage, then optionally launch network fetch in background to refresh; UI remains responsive. |
+| Create Listing (form) | Autosave drafts periodically using a coroutine (e.g., every 3-5 s) in `Dispatchers.IO`; image compression and uploading scheduled in background worker; if user leaves form screen, pending tasks persist and run via WorkManager. |
+| Upload Images | Image compression and uploading tasks executed via coroutines or isolates; concurrency limit (e.g., max 3 uploads at once) to avoid saturating CPU/network; handle cancellation if user aborts. |
+| App Launch / Prefetch | On launch, schedule one-off background task (WorkManager) that prefetched data if TTL expired and network available; uses `Dispatchers.Default` or background isolate to avoid delaying splash screen. |
+
+### 6.4 Rationale & Trade-offs  
+- **Responsiveness vs Complexity**: Using coroutines/isolates keeps UI fluid but adds complexity such as cancellation, error propagation, concurrency control.  
+- **Parallelism vs Resource Usage**: Running multiple uploads in parallel improves throughput, but may increase battery / data usage; we limit concurrency and respect user connectivity conditions.  
+- **Lifecycle Safety**: Structured concurrency helps avoid tasks running after UI is destroyed (avoiding leaks/ANRs).  
+- **Testing & Debugging**: Concurrency introduces subtle bugs (data races, cancellation issues). We adopt best-practices (structured scopes, avoiding shared mutable state) to minimise risk. :contentReference[oaicite:3]{index=3}  
+- **Resource Constraints**: On low-end devices, heavy concurrent tasks may degrade performance. We throttle background work, schedule for non-peak usage, and provide UX feedback (e.g., progress indicators, cancel option).
 
 ---
 
