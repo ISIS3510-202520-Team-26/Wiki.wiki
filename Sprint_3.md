@@ -24,9 +24,6 @@
 | Métricas de respuesta del vendedor – **Flutter** | Nuevo | UI y tracking para tiempos de respuesta a consultas; widgets de SLA por vendedor. | Juan Andrés Eslava – @juaneslava (Flutter) |
 | Métricas de respuesta del vendedor – **Kotlin** | Nuevo | Recolección de eventos y exposición de métricas para dashboards nativos. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
 
-> **Nota:** Por solicitud, **todas las tareas de registro e inicio de sesión en Flutter** quedan asignadas exclusivamente a **Nicolás Ardila (@Nicoomega)**. Las tareas de Kotlin se mantienen sin cambios.
-
-
 
 
 ---
