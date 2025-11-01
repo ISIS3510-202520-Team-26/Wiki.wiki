@@ -1,16 +1,15 @@
 # Sprint 3 – Wiki  
 
 ---
-
-## 1. Lista de funciones
+## 1. Lista de funciones (Actualizada)
 
 | Función | Estado (Nuevo / Mejorado) | Descripción | Autor |
 |---|---|---|---|
-| Registro e inicio de sesión (OAuth + email) – **Flutter** | Nuevo | Pantallas y lógica de autenticación con validaciones, manejo de tokens y refresh; integra `/auth/login` y `/auth/register`. | Juan Andrés Eslava – @juaneslava (Flutter) |
+| Registro e inicio de sesión (OAuth + email) – **Flutter** | Nuevo | Pantallas y lógica de autenticación con validaciones, manejo de tokens y refresh; integra `/auth/login` y `/auth/register`. | Nicolás Ardila – @Nicoomega (Flutter) |
 | Registro e inicio de sesión – **Kotlin** | Nuevo | Módulo nativo para autenticación (ViewModel + Repository), almacenamiento seguro de tokens y manejo de estados. | Carlos Casadiego – @cdcp2 (Kotlin) |
-| Listados y paginación infinita – **Flutter** | Mejorado | Optimiza scroll con `lazy loading`, placeholders y `cached_network_image`; mejora rendimiento en equipos de 4 GB RAM. | Tomás Rodríguez – @TrodriTen (Flutter) |
+| Listados y paginación infinita – **Flutter** | Mejorado | Optimiza scroll con `lazy loading`, placeholders y `cached_network_image`; mejora rendimiento en equipos de 4 GB RAM. | Tomas Rodriguez – @TrodriTen (Flutter) |
 | Listados y paginación – **Kotlin** | Mejorado | Implementa `Paging`/`LazyColumn` con cache y reintentos; manejo de vacíos y errores de red. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
-| Detalle de producto y subida de imágenes – **Flutter** | Mejorado | Compresión, progreso de carga y reintentos exponenciales; manejo de nulls (avatar) y estados de red. | Tomás Rodríguez – @TrodriTen (Flutter) |
+| Detalle de producto y subida de imágenes – **Flutter** | Mejorado | Compresión, progreso de carga y reintentos exponenciales; manejo de nulls (avatar) y estados de red. | Tomas Rodriguez – @TrodriTen (Flutter) |
 | Servicio nativo de subida segmentada – **Kotlin** | Nuevo | `ForegroundService` para carga por chunks con notificación persistente y reanudación tras cortes de red. | Carlos Casadiego – @cdcp2 (Kotlin) |
 | Carrito y checkout con idempotencia – **Flutter** | Nuevo | Flujo UI de compra con deshabilitado de botón, claves idempotentes y confirmación; integra `/orders/checkout`. | Nicolás Ardila – @Nicoomega (Flutter) |
 | Cliente de idempotencia en pago – **Kotlin** | Nuevo | Interceptor que adjunta `Idempotency-Key`, maneja duplicados y timeouts para llamadas de pago. | Carlos Casadiego – @cdcp2 (Kotlin) |
@@ -18,12 +17,16 @@
 | Búsqueda sin tildes – **Kotlin** | Nuevo | Utilidad de normalización y pruebas unitarias; aplica en barra de búsqueda y sugerencias. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
 | Modo offline y cambios de red – **Flutter** | Mejorado | Detecta Wi-Fi/4G, muestra banner *Sin Internet*, cola acciones y reintenta al reconectar; soporte portal cautivo. | Juan Andrés Eslava – @juaneslava (Flutter) |
 | Monitor de red y portal cautivo – **Kotlin** | Mejorado | Observa conectividad, detecta “conectado sin Internet” y abre portal cautivo cuando aplique. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
-| Deep links y notificaciones push – **Flutter** | Mejorado | Manejo de enlaces desde email y push (Firebase), rutas seguras y fallback en iOS. | Tomás Rodríguez – @TrodriTen (Flutter) |
+| Deep links y notificaciones push – **Flutter** | Mejorado | Manejo de enlaces desde email y push (Firebase), rutas seguras y fallback en iOS. | Tomas Rodriguez – @TrodriTen (Flutter) |
 | App Links / Deep Links – **Kotlin** | Mejorado | Configura `intent-filters` y navegación segura; valida parámetros y estados de sesión. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
 | Persistencia local de carrito – **Flutter** | Nuevo | Guarda carrito cifrado (Hive/SharedPreferences) para usuarios sin sesión; TTL y restauración. | Nicolás Ardila – @Nicoomega (Flutter) |
 | Persistencia local de carrito – **Kotlin** | Nuevo | Room/EncryptedPrefs para carrito “guest” con migraciones y limpieza por TTL. | Carlos Casadiego – @cdcp2 (Kotlin) |
 | Métricas de respuesta del vendedor – **Flutter** | Nuevo | UI y tracking para tiempos de respuesta a consultas; widgets de SLA por vendedor. | Juan Andrés Eslava – @juaneslava (Flutter) |
 | Métricas de respuesta del vendedor – **Kotlin** | Nuevo | Recolección de eventos y exposición de métricas para dashboards nativos. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
+
+> **Nota:** Por solicitud, **todas las tareas de registro e inicio de sesión en Flutter** quedan asignadas exclusivamente a **Nicolás Ardila (@Nicoomega)**. Las tareas de Kotlin se mantienen sin cambios.
+
+
 
 
 ---
