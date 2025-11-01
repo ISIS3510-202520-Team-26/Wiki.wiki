@@ -268,7 +268,7 @@ Embed new architecture diagram (link to image)
 
 ## 11. Ethics & Collaboration  
 - ## Ethics Video
-[Youtube Video Link](https://youtu.be/ZJS3vGo1oFI) 
+[Youtube Video Link](https://www.youtube.com/watch?v=AztluLw3viM) 
 - Statement of team collaboration practices and adherence to guidelines  
 ---
 ## Contributions
