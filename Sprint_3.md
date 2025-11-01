@@ -256,9 +256,43 @@ Embed new architecture diagram (link to image)
 ---
 
 ## 9. Testing & Bug Tracking  
-### 9.1 Device Testing  
-- List of real device models tested  
-- Summary of test environments (network offline, switching networks)  
+## 9.1 Pruebas de dispositivos
+
+### Lista de modelos de dispositivos reales probados
+| Plataforma | Marca / Modelo | Versión SO | RAM | Resultado breve |
+|-----------|-----------------|------------|-----|-----------------|
+| Android   | Samsung Galaxy A54 5G | Android 14 | 8 GB | OK – rendimiento fluido, cámara y carga de imágenes correctas |
+| Android   | Samsung Galaxy A14 | Android 13 | 4 GB | OK – leve retraso al cargar listados con >50 ítems |
+| Android   | Xiaomi Redmi Note 12 | Android 13 | 6 GB | OK – scroll estable; verificado modo oscuro |
+| Android   | Motorola Moto G54 | Android 14 | 8 GB | OK – cambio de redes estable (Wi-Fi ⇄ 4G) |
+| Android   | Google Pixel 6 | Android 14 | 8 GB | OK – notificaciones push y deep links verificados |
+| Android   | Huawei P40 Lite (sin GMS) | Android 10 | 6 GB | Parcial – requiere fallback para push/Google Sign-In |
+| iOS       | iPhone 11 | iOS 18.1 | 4 GB | OK – safe areas/notch correctos |
+| iOS       | iPhone 13 | iOS 18.1 | 4 GB | OK – rendimiento y animaciones fluidas |
+| iOS       | iPhone SE (3ra gen) | iOS 18.1 | 4 GB | OK – tipografías ajustadas en pantallas pequeñas |
+
+> Build probado: **1.0.0** (Flutter), entornos **Staging/Prod-like** con backend FastAPI.
+
+---
+
+### Resumen de los entornos de prueba (red sin conexión, cambio de redes)
+| Escenario | Pasos clave | Resultado esperado | Estado |
+|----------|-------------|--------------------|--------|
+| **Red sin conexión (modo avión / sin datos)** | Abrir app → iniciar sesión con token cacheado → navegar listados cacheados → intentar crear publicación | Mensajes de “Sin conexión”, cola local de acciones (borradores) y reintento al reconectar |  OK (Android/iOS) |
+| **Pérdida intermitente durante compra** | Iniciar checkout → cortar red en pago → reanudar | Transacción idempotente; pedido no duplicado; reintento guiado |  OK (Pixel 6, iPhone 13) |
+| **Cambio Wi-Fi ⇄ 4G/5G en uso** | Navegar listados → apagar Wi-Fi → seguir en 4G/5G → volver a Wi-Fi | Sesión persiste; reconexión transparente; spinner corto |  OK (A54, G54, iPhone 11) |
+| **Cambio 2.4 GHz ⇄ 5 GHz** | Conectarse a 2.4 GHz → cambiar a 5 GHz | No cierre de sesión; peticiones reanudadas |  OK |
+| **Portal cautivo (Wi-Fi con login)** | Conectarse sin autenticar portal | Detección de “Conectado sin Internet” y guía para abrir portal |  Ajuste menor de copy |
+| **Alta latencia / pérdida (250 ms, 5%)** | Emulación en dev tools | Timeouts manejados; reintentos exponenciales |  OK |
+| **Inicio en frío sin red** | Lanzar app sin conectividad | Carga del shell + estado offline; no crash |  OK |
+| **Notificaciones push** | Enviar push con app en segundo plano | Recepción en Android/iOS; fallback en Huawei sin GMS |  Fallback documentado |
+
+**Observaciones y acciones**
+- Ajustar copy en estado *Portal cautivo* para guiar al usuario a “Abrir portal”.
+- Mantener fallback para dispositivos sin GMS (Huawei): email/alerts in-app en lugar de push.
+- Optimizar paginación de listados para equipos de 4 GB RAM (A14) cuando haya >50 ítems.
+
+  
 ### 9.2 Known Bugs & Mitigations  
 | Bug ID | Description | Status / Mitigation |
 |--------|-------------|---------------------|
