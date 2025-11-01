@@ -12,9 +12,11 @@
 
 ## 2. Business Questions (BQs) for Sprint 3  
 | BQ ID | Question | Type | Rationale | Implementation Screen/Data |
-|-------|----------|------|-----------|--------------------------|
-| BQ 3.1 | [Text of question] | Type [1/2/3/4/5] | Explanation of why this question matters | e.g., Dashboard > Analytics |
-| … | … | … | … | … |
+|-------|-----------|------|-----------|-----------------------------|
+| BQ 3.1 | Which product categories have the highest sales among university students this month? | Type 2 | Understanding which categories are most popular helps the team prioritize marketing efforts and manage inventory accordingly. | Dashboard > Sales Analytics |
+| BQ 3.2 | What is the average response time of sellers to student inquiries? | Type 3 | Measuring seller responsiveness improves user experience and trust within the marketplace. This metric can guide training or policy changes. | Dashboard > Seller Performance |
+| BQ 3.3 | How many new student users registered and completed at least one purchase in the last 30 days? | Type 2 | Tracking active new users helps assess the effectiveness of onboarding and promotional campaigns targeting new students. | Dashboard > User Growth Metrics |
+
 
 ---
 
