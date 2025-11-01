@@ -270,4 +270,6 @@ Embed new architecture diagram (link to image)
 - ## Ethics Video
 [Youtube Video Link](https://youtu.be/ZJS3vGo1oFI) 
 - Statement of team collaboration practices and adherence to guidelines  
-- Contributions acknowledgement (same format as previous sprints)  
+---
+## Contributions
+Team contributions are identified through the *Author* and *Authors* tags in each section of this page. When no specific author is mentioned, the content is understood to have been discussed and developed collectively, meaning authorship is shared among the six members.
