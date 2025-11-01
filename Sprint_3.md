@@ -267,6 +267,7 @@ Embed new architecture diagram (link to image)
 ---
 
 ## 11. Ethics & Collaboration  
-- Link to Ethics video  
+- ## Ethics Video
+[Youtube Video Link](https://youtu.be/ZJS3vGo1oFI) 
 - Statement of team collaboration practices and adherence to guidelines  
 - Contributions acknowledgement (same format as previous sprints)  
