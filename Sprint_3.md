@@ -291,12 +291,23 @@ Embed new architecture diagram (link to image)
 - Optimizar paginación de listados para equipos de 4 GB RAM (A14) cuando haya >50 ítems.
 
   
-### 9.2 Known Bugs & Mitigations  
-| Bug ID | Description | Status / Mitigation |
-|--------|-------------|---------------------|
-| [BUG-001] | … | Fixed / Work-around |
-| … | … | … |
-> *Note: Each bug found may deduct 0.3 points — ensure you document them.*
+## 9.2 Errores conocidos y mitigaciones
+
+| ID del error | Descripción | Estado / Mitigación |
+|--------------|-------------|---------------------|
+| [BUG-001] | Detección y copy insuficiente en redes con portal cautivo (Wi-Fi requiere login). | Corregido – Banner “Conectado sin internet” con CTA “Abrir portal”; redirección a portal. |
+| [BUG-002] | Duplicación de pedidos al reconectar durante el checkout. | Corregido – Claves de idempotencia en API y deshabilitar botón “Pagar” tras primer toque. |
+| [BUG-003] | Listados lentos en equipos de 4 GB RAM con >50 ítems. | Corregido – Paginación, `cached_network_image`, placeholders y lazy loading. |
+| [BUG-004] | Push notifications no disponibles en Huawei sin GMS. | Solución alternativa – Inbox in-app y alertas por email; documentado para usuarios Huawei. |
+| [BUG-005] | Fallas al subir imágenes en redes lentas (timeout). | En progreso – Subida segmentada, reintentos exponenciales, límite 10 MB e indicador de progreso. |
+| [BUG-006] | Sesión expirada (401) redirige a login sin intentar refresh. | Corregido – Flujo de refresh token con interceptores y cola de solicitudes. |
+| [BUG-007] | Búsqueda no ignora tildes/acentos (ej. “computación” vs “computacion”). | Corregido – Normalización NFD y eliminación de diacríticos en backend y cliente. |
+| [BUG-008] | Carrito se pierde al cerrar la app si no hay sesión iniciada. | Corregido – Persistencia local cifrada (Hive/SharedPreferences) con TTL. |
+| [BUG-009] | Crash en detalle de producto cuando el vendedor no tiene avatar (null). | Corregido – Placeholder por defecto y validación de nulls. |
+| [BUG-010] | Botón “Atrás” en Android cierra la app durante el checkout. | Corregido – `WillPopScope` con confirmación y bloqueo durante el pago. |
+| [BUG-011] | Formato de precios en COP inconsistente (separadores). | Corregido – `NumberFormat('es_CO')` en todas las vistas y en reportes. |
+| [BUG-012] | Deep links desde correo abren pantalla en blanco en iOS. | En revisión – Ajuste de Associated Domains y manejo de escena; link alterno “Abrir en app”. |
+
 
 ---
 
