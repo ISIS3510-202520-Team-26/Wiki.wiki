@@ -267,9 +267,7 @@ Embed new architecture diagram (link to image)
 | Android   | Motorola Moto G54 | Android 14 | 8 GB | OK – cambio de redes estable (Wi-Fi ⇄ 4G) |
 | Android   | Google Pixel 6 | Android 14 | 8 GB | OK – notificaciones push y deep links verificados |
 | Android   | Huawei P40 Lite (sin GMS) | Android 10 | 6 GB | Parcial – requiere fallback para push/Google Sign-In |
-| iOS       | iPhone 11 | iOS 18.1 | 4 GB | OK – safe areas/notch correctos |
-| iOS       | iPhone 13 | iOS 18.1 | 4 GB | OK – rendimiento y animaciones fluidas |
-| iOS       | iPhone SE (3ra gen) | iOS 18.1 | 4 GB | OK – tipografías ajustadas en pantallas pequeñas |
+
 
 > Build probado: **1.0.0** (Flutter), entornos **Staging/Prod-like** con backend FastAPI.
 
