@@ -1,29 +1,50 @@
 # Sprint 3 – Wiki  
 
 ---
-## 1. Lista de funciones (Actualizada)
+## 4. New Features Implemented in Sprint 4
 
-| Función | Estado (Nuevo / Mejorado) | Descripción | Autor |
-|---|---|---|---|
-| Registro e inicio de sesión (OAuth + email) – **Flutter** | Nuevo | Pantallas y lógica de autenticación con validaciones, manejo de tokens y refresh; integra `/auth/login` y `/auth/register`. | Nicolás Ardila – @Nicoomega (Flutter) |
-| Registro e inicio de sesión – **Kotlin** | Nuevo | Módulo nativo para autenticación (ViewModel + Repository), almacenamiento seguro de tokens y manejo de estados. | Carlos Casadiego – @cdcp2 (Kotlin) |
-| Listados y paginación infinita – **Flutter** | Mejorado | Optimiza scroll con `lazy loading`, placeholders y `cached_network_image`; mejora rendimiento en equipos de 4 GB RAM. | Tomas Rodriguez – @TrodriTen (Flutter) |
-| Listados y paginación – **Kotlin** | Mejorado | Implementa `Paging`/`LazyColumn` con cache y reintentos; manejo de vacíos y errores de red. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
-| Detalle de producto y subida de imágenes – **Flutter** | Mejorado | Compresión, progreso de carga y reintentos exponenciales; manejo de nulls (avatar) y estados de red. | Tomas Rodriguez – @TrodriTen (Flutter) |
-| Servicio nativo de subida segmentada – **Kotlin** | Nuevo | `ForegroundService` para carga por chunks con notificación persistente y reanudación tras cortes de red. | Carlos Casadiego – @cdcp2 (Kotlin) |
-| Carrito y checkout con idempotencia – **Flutter** | Nuevo | Flujo UI de compra con deshabilitado de botón, claves idempotentes y confirmación; integra `/orders/checkout`. | Nicolás Ardila – @Nicoomega (Flutter) |
-| Cliente de idempotencia en pago – **Kotlin** | Nuevo | Interceptor que adjunta `Idempotency-Key`, maneja duplicados y timeouts para llamadas de pago. | Carlos Casadiego – @cdcp2 (Kotlin) |
-| Búsqueda sin tildes (normalización) – **Flutter** | Nuevo | Normaliza cadenas (NFD) para búsquedas “computación” ≈ “computacion”; unifica filtros por categoría. | Nicolás Ardila – @Nicoomega (Flutter) |
-| Búsqueda sin tildes – **Kotlin** | Nuevo | Utilidad de normalización y pruebas unitarias; aplica en barra de búsqueda y sugerencias. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
-| Modo offline y cambios de red – **Flutter** | Mejorado | Detecta Wi-Fi/4G, muestra banner *Sin Internet*, cola acciones y reintenta al reconectar; soporte portal cautivo. | Juan Andrés Eslava – @juaneslava (Flutter) |
-| Monitor de red y portal cautivo – **Kotlin** | Mejorado | Observa conectividad, detecta “conectado sin Internet” y abre portal cautivo cuando aplique. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
-| Deep links y notificaciones push – **Flutter** | Mejorado | Manejo de enlaces desde email y push (Firebase), rutas seguras y fallback en iOS. | Tomas Rodriguez – @TrodriTen (Flutter) |
-| App Links / Deep Links – **Kotlin** | Mejorado | Configura `intent-filters` y navegación segura; valida parámetros y estados de sesión. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
-| Persistencia local de carrito – **Flutter** | Nuevo | Guarda carrito cifrado (Hive/SharedPreferences) para usuarios sin sesión; TTL y restauración. | Nicolás Ardila – @Nicoomega (Flutter) |
-| Persistencia local de carrito – **Kotlin** | Nuevo | Room/EncryptedPrefs para carrito “guest” con migraciones y limpieza por TTL. | Carlos Casadiego – @cdcp2 (Kotlin) |
-| Métricas de respuesta del vendedor – **Flutter** | Nuevo | UI y tracking para tiempos de respuesta a consultas; widgets de SLA por vendedor. | Juan Andrés Eslava – @juaneslava (Flutter) |
-| Métricas de respuesta del vendedor – **Kotlin** | Nuevo | Recolección de eventos y exposición de métricas para dashboards nativos. | Sebastián Umaña – @sebastian-umanap (Kotlin) |
+Below is the list of Sprint 4 features across both apps.  
+Each feature indicates whether it uses multi-threading, local storage, caching, and eventual connectivity.
 
+----------------------------------------------------------------------
+### 4.1 FEATURES LIST (UPDATED)
+----------------------------------------------------------------------
+
+| ID   | Feature Name                               | Platform | Sprint | Multi-threading | Local Storage | Caching | Eventual Connectivity | Description | Author |
+|------|---------------------------------------------|----------|--------|------------------|---------------|---------|------------------------|-------------|--------|
+| F-01 | Optimized Home Feed Loader                  | Flutter  | 4      | Yes              | No            | Yes     | Yes                    | Faster feed loading with async image + data fetching. | [Member A] |
+| F-02 | Offline Draft Listings                      | Flutter  | 4      | No               | Yes           | No      | Yes                    | Allows saving drafts offline. | [Member B] |
+| F-03 | Cached Product Details                      | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Loads product details offline using local cache. | [Member A] |
+| F-04 | Background Image Compression                | Flutter  | 4      | Yes              | No            | No      | Yes                    | Compresses large images using isolates before upload. | [Member C] |
+| F-05 | Improved Search + Local Session Cache       | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Caches recent searches for faster access. | [Member C] |
+| F-06 | Listing Sync Worker (Outbox System)         | Kotlin   | 4      | Yes              | Yes           | No      | Yes                    | Retries listing uploads in background when connection returns. | [Member D] |
+| F-07 | Local Favorites Storage                     | Kotlin   | 4      | No               | Yes           | No      | Yes                    | Favorites stored offline and synced later. | [Member E] |
+| F-08 | Cached Thumbnails for Home Feed             | Kotlin   | 4      | No               | No            | Yes     | Yes                    | Caches thumbnails to improve scrolling performance. | [Member D] |
+| F-09 | Multi-threaded Checkout Verification        | Kotlin   | 4      | Yes              | No            | No      | Yes                    | Performs checkout verification using Dispatchers.IO. | [Member F] |
+| F-10 | Seller Analytics Snapshot (Local Cache)     | Kotlin   | 4      | No               | Yes           | Yes     | Yes                    | Stores analytics snapshot for offline viewing. | [Member E] |
+
+----------------------------------------------------------------------
+### 4.2 VIEWS IMPLEMENTED IN SPRINT 4
+----------------------------------------------------------------------
+
+| View ID | Screen / View Name                     | Platform | Sprint | Related Features | Purpose | Author |
+|---------|----------------------------------------|----------|--------|------------------|---------|--------|
+| V-01    | Enhanced Home Feed                     | Flutter  | 4      | F-01, F-03       | Faster browsing with caching and async fetch. | [Member A] |
+| V-02    | Draft Listing Editor                   | Flutter  | 4      | F-02             | Create and store drafts offline. | [Member B] |
+| V-03    | Product Detail (Cached Mode)           | Flutter  | 4      | F-03             | Shows cached details when offline. | [Member A] |
+| V-04    | Improved Search Page                   | Flutter  | 4      | F-05             | Search with normalization and session cache. | [Member C] |
+| V-05    | Outbox & Retry Handler View            | Kotlin   | 4      | F-06             | Displays pending operations waiting for network. | [Member D] |
+| V-06    | Favorites List                         | Kotlin   | 4      | F-07             | Favorites stored offline and synced later. | [Member E] |
+| V-07    | Cached Feed                            | Kotlin   | 4      | F-08             | Faster feed thanks to thumbnail caching. | [Member D] |
+| V-08    | Checkout Verification Screen           | Kotlin   | 4      | F-09             | Multi-threaded validation for checkout. | [Member F] |
+| V-09    | Seller Analytics Snapshot View         | Kotlin   | 4      | F-10             | Displays analytics stored locally. | [Member E] |
+
+
+----------------------------------------------------------------------
+NOTES:
+- All features follow eventual connectivity as required.
+- The section includes: at least one multi-threading feature, one local storage feature, and one caching feature per app.
+- Member placeholders may be replaced by real contributors.
 
 
 ---
