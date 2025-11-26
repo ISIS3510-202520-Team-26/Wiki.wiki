@@ -57,6 +57,7 @@ Sprint 4 also introduced new features and views that integrate these improvement
 - **How Sprint 4 advances the value:**  
   - _[1–2 paragraphs tying new features + micro-optimizations to making the value more real: faster app, smoother flows, better offline behavior, etc.]_
 
+</be>
 </details>
 
 ---
@@ -93,17 +94,13 @@ Sprint 4 also introduced new features and views that integrate these improvement
   _[What was slow? which screen?]_
 
 - **Code before (snippet):**  
-  ```kotlin
-  // [BEFORE – small focused snippet]
-  ```
+  [BEFORE – small focused snippet here]
 
 - **Optimization applied:**  
   - _[e.g., moved blocking I/O off main thread, used list diffing instead of rebuild, memoized expensive computation, etc.]_
 
 - **Code after (snippet):**  
-  ```kotlin
-  // [AFTER – small focused snippet]
-  ```
+  [AFTER – small focused snippet here]
 
 - **Profiler comparison (table):**
 
@@ -125,23 +122,24 @@ _Same structure as 3.2; repeat per optimization you want to show clearly._
 - **Impact on user experience:**  
   - _[Short paragraph connecting numbers to UX: less jank, quicker feedback, less battery, etc.]_
 
+</be>
 </details>
 
 ---
-## New Features Implemented - Sprint 4
+
+## 4. New Features Implemented in Sprint 4
 
 ----------------------------------------------------------------------
 ### 4.1 FEATURES LIST (UPDATED)
 ----------------------------------------------------------------------
 
 | ID   | Feature Name                               | Platform | Sprint | Multi-threading | Local Storage | Caching | Eventual Connectivity | Description | Author |
-|------|---------------------------------------------|----------|--------|------------------|---------------|---------|------------------------|-------------|--------|
+|------|--------------------------------------------|----------|--------|------------------|---------------|---------|------------------------|-------------|--------|
 | F-01 | Optimized Home Feed Loader                  | Flutter  | 4      | Yes              | No            | Yes     | Yes                    | Faster feed loading with async image + data fetching. | Tomas Rodriguez – @TrodriTen |
 | F-02 | Offline Draft Listings                      | Flutter  | 4      | No               | Yes           | No      | Yes                    | Allows saving drafts offline. | Nicolás Ardila – @Nicoomega |
 | F-03 | Cached Product Details                      | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Loads product details offline using local cache. | Tomas Rodriguez – @TrodriTen |
 | F-04 | Background Image Compression                | Flutter  | 4      | Yes              | No            | No      | Yes                    | Compresses large images using isolates before upload. | Juan Andrés Eslava – @juaneslava |
 | F-05 | Improved Search + Local Session Cache       | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Caches recent searches for faster access. | Nicolás Ardila – @Nicoomega |
-
 | F-06 | Listing Sync Worker (Outbox System)         | Kotlin   | 4      | Yes              | Yes           | No      | Yes                    | Retries listing uploads in background when connection returns. | Carlos Casadiego – @cdcp2 |
 | F-07 | Local Favorites Storage                     | Kotlin   | 4      | No               | Yes           | No      | Yes                    | Favorites stored offline and synced later. | Sebastián Umaña – @sebastian-umanap |
 | F-08 | Cached Thumbnails for Home Feed             | Kotlin   | 4      | No               | No            | Yes     | Yes                    | Caches thumbnails to improve scrolling performance. | Sebastián Umaña – @sebastian-umanap |
@@ -158,7 +156,6 @@ _Same structure as 3.2; repeat per optimization you want to show clearly._
 | V-02    | Draft Listing Editor                   | Flutter  | 4      | F-02             | Create and store drafts offline. | Nicolás Ardila – @Nicoomega |
 | V-03    | Product Detail (Cached Mode)           | Flutter  | 4      | F-03             | Shows cached details when offline. | Tomas Rodriguez – @TrodriTen |
 | V-04    | Improved Search Page                   | Flutter  | 4      | F-05             | Search with normalization and session cache. | Nicolás Ardila – @Nicoomega |
-
 | V-05    | Outbox & Retry Handler View            | Kotlin   | 4      | F-06             | Displays pending operations waiting for network. | Carlos Casadiego – @cdcp2 |
 | V-06    | Favorites List                         | Kotlin   | 4      | F-07             | Favorites stored offline and synced later. | Sebastián Umaña – @sebastian-umanap |
 | V-07    | Cached Feed                            | Kotlin   | 4      | F-08             | Faster feed thanks to thumbnail caching. | Sebastián Umaña – @sebastian-umanap |
@@ -235,8 +232,8 @@ NOTES:
 
 | Feature ID | Platform | Async mechanism | What runs off main thread? |
 |-----------|----------|-----------------|----------------------------|
-| F-0x | Flutter | `Future/async/await` | `[e.g., API calls, image compression]` |
-| F-0y | Kotlin | Coroutines (`Dispatchers.IO`) | `[e.g., database + network]` |
+| F-0x | Flutter | Future/async/await | `[e.g., API calls, image compression]` |
+| F-0y | Kotlin | Coroutines (Dispatchers.IO) | `[e.g., database + network]` |
 
 ### 6.4 Caching Strategy (Recap)
 
