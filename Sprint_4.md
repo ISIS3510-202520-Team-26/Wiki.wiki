@@ -3,16 +3,6 @@
 
 ---
 
-## 0. Quick Links
-
-- **Repository:** `[link to repo]`
-- **Branch for Sprint 4:** `sprint4/[branch-name]`
-- **App builds:**  
-  - Android: `[Firebase App Distribution link]`  
-  - iOS: `[TestFlight / instructions link]`
-
----
-
 ## 1. Scope of Sprint 4
 
 - **Goal of this sprint:**  
@@ -348,22 +338,5 @@ _Same structure as 3.2; repeat per optimization you want to show clearly._
 
 </be>
 </details>
-
----
-
-## 10. Contributions
-
-> Same style as previous sprints: use *Author* / *Authors* tags inside each section.
-
-- **Contributions convention:**  
-  - When a section has `*Author:*`, that person is the main owner.  
-  - If no author is explicitly written in the section, content is considered **collective**.
-
-- You can finish with a small bullet list:
-
-  - **Flutter app:** `[names + short summary]`  
-  - **Kotlin app:** `[names + short summary]`  
-  - **Backend / analytics / profiling:** `[names + short summary]`  
-  - **Wiki & documentation:** `[names + short summary]`
 
 ---
