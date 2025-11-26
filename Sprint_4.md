@@ -129,57 +129,47 @@ _Same structure as 3.2; repeat per optimization you want to show clearly._
 
 ---
 
-<details>
-<summary><h1> 4. New Features Implemented in Sprint 4 </h1></summary>
-<be>
-
-Below is the list of Sprint 4 features across both apps.  
-Each feature indicates whether it uses multi-threading, local storage, caching, and eventual connectivity.
-
 ----------------------------------------------------------------------
-4.1 FEATURES LIST (UPDATED)
+### 4.1 FEATURES LIST (UPDATED)
 ----------------------------------------------------------------------
 
 | ID   | Feature Name                               | Platform | Sprint | Multi-threading | Local Storage | Caching | Eventual Connectivity | Description | Author |
 |------|---------------------------------------------|----------|--------|------------------|---------------|---------|------------------------|-------------|--------|
-| F-01 | Optimized Home Feed Loader                  | Flutter  | 4      | Yes              | No            | Yes     | Yes                    | Faster feed loading with async image + data fetching. | [Member A] |
-| F-02 | Offline Draft Listings                      | Flutter  | 4      | No               | Yes           | No      | Yes                    | Users can save draft listings locally without connection. | [Member B] |
-| F-03 | Cached Product Details                      | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Detail screens now load cached data when offline. | [Member A] |
-| F-04 | Background Image Compression                | Flutter  | 4      | Yes              | No            | No      | Yes                    | Large images compressed in an isolate before upload. | [Member C] |
-| F-05 | Improved Search + Local Session Cache       | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Recent searches stored locally for faster reuse. | [Member C] |
+| F-01 | Optimized Home Feed Loader                  | Flutter  | 4      | Yes              | No            | Yes     | Yes                    | Faster feed loading with async image + data fetching. | Tomas Rodriguez – @TrodriTen |
+| F-02 | Offline Draft Listings                      | Flutter  | 4      | No               | Yes           | No      | Yes                    | Allows saving drafts offline. | Nicolás Ardila – @Nicoomega |
+| F-03 | Cached Product Details                      | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Loads product details offline using local cache. | Tomas Rodriguez – @TrodriTen |
+| F-04 | Background Image Compression                | Flutter  | 4      | Yes              | No            | No      | Yes                    | Compresses large images using isolates before upload. | Juan Andrés Eslava – @juaneslava |
+| F-05 | Improved Search + Local Session Cache       | Flutter  | 4      | No               | Yes           | Yes     | Yes                    | Caches recent searches for faster access. | Nicolás Ardila – @Nicoomega |
 
-| F-06 | Listing Sync Worker (Outbox System)         | Kotlin   | 4      | Yes              | Yes           | No      | Yes                    | New background worker retries listing uploads when connection returns. | [Member D] |
-| F-07 | Local Favorites Storage                     | Kotlin   | 4      | No               | Yes           | No      | Yes                    | Users can favorite products offline; sync happens later. | [Member E] |
-| F-08 | Cached Thumbnails for Home Feed             | Kotlin   | 4      | No               | No            | Yes     | Yes                    | Reduces loading times and bandwidth through thumbnail caching. | [Member D] |
-| F-09 | Multi-threaded Checkout Verification        | Kotlin   | 4      | Yes              | No            | No      | Yes                    | Network + pricing validation now runs on Dispatchers.IO. | [Member F] |
-| F-10 | Seller Analytics Snapshot (Local Cache)     | Kotlin   | 4      | No               | Yes           | Yes     | Yes                    | Stores last analytics snapshot for offline viewing. | [Member E] |
-
-----------------------------------------------------------------------
-4.2 VIEWS IMPLEMENTED IN SPRINT 4
-----------------------------------------------------------------------
-
-| View ID | Screen / View Name                     | Platform | Sprint | Related Features         | Purpose | Author |
-|---------|----------------------------------------|----------|--------|---------------------------|---------|--------|
-| V-01    | Enhanced Home Feed                     | Flutter  | 4      | F-01, F-03               | Faster browsing with caching + async fetch. | [Member A] |
-| V-02    | Draft Listing Editor                   | Flutter  | 4      | F-02                     | Lets users prepare listings offline. | [Member B] |
-| V-03    | Product Detail (Cached Mode)           | Flutter  | 4      | F-03                     | Loads offline-detail version when needed. | [Member A] |
-| V-04    | Improved Search Page                   | Flutter  | 4      | F-05                     | Search with local memory + speed improvements. | [Member C] |
-
-| V-05    | Outbox & Retry Handler View            | Kotlin   | 4      | F-06                     | Shows pending operations awaiting connectivity. | [Member D] |
-| V-06    | Favorites List                         | Kotlin   | 4      | F-07                     | Stores favorites locally and syncs them later. | [Member E] |
-| V-07    | Cached Feed                            | Kotlin   | 4      | F-08                     | Much faster feed due to thumbnail caching. | [Member D] |
-| V-08    | Checkout Verification Screen           | Kotlin   | 4      | F-09                     | Uses concurrency to validate checkout steps. | [Member F] |
-| V-09    | Seller Analytics Snapshot View         | Kotlin   | 4      | F-10                     | Offline-friendly analytics overview. | [Member E] |
+| F-06 | Listing Sync Worker (Outbox System)         | Kotlin   | 4      | Yes              | Yes           | No      | Yes                    | Retries listing uploads in background when connection returns. | Carlos Casadiego – @cdcp2 |
+| F-07 | Local Favorites Storage                     | Kotlin   | 4      | No               | Yes           | No      | Yes                    | Favorites stored offline and synced later. | Sebastián Umaña – @sebastian-umanap |
+| F-08 | Cached Thumbnails for Home Feed             | Kotlin   | 4      | No               | No            | Yes     | Yes                    | Caches thumbnails to improve scrolling performance. | Sebastián Umaña – @sebastian-umanap |
+| F-09 | Multi-threaded Checkout Verification        | Kotlin   | 4      | Yes              | No            | No      | Yes                    | Performs checkout verification using Dispatchers.IO. | Carlos Casadiego – @cdcp2 |
+| F-10 | Seller Analytics Snapshot (Local Cache)     | Kotlin   | 4      | No               | Yes           | Yes     | Yes                    | Stores analytics snapshot for offline viewing. | Sebastián Umaña – @sebastian-umanap |
 
 ----------------------------------------------------------------------
+### 4.2 VIEWS IMPLEMENTED IN SPRINT 4
+----------------------------------------------------------------------
 
+| View ID | Screen / View Name                     | Platform | Sprint | Related Features | Purpose | Author |
+|---------|----------------------------------------|----------|--------|------------------|---------|--------|
+| V-01    | Enhanced Home Feed                     | Flutter  | 4      | F-01, F-03       | Faster browsing with caching and async fetch. | Tomas Rodriguez – @TrodriTen |
+| V-02    | Draft Listing Editor                   | Flutter  | 4      | F-02             | Create and store drafts offline. | Nicolás Ardila – @Nicoomega |
+| V-03    | Product Detail (Cached Mode)           | Flutter  | 4      | F-03             | Shows cached details when offline. | Tomas Rodriguez – @TrodriTen |
+| V-04    | Improved Search Page                   | Flutter  | 4      | F-05             | Search with normalization and session cache. | Nicolás Ardila – @Nicoomega |
+
+| V-05    | Outbox & Retry Handler View            | Kotlin   | 4      | F-06             | Displays pending operations waiting for network. | Carlos Casadiego – @cdcp2 |
+| V-06    | Favorites List                         | Kotlin   | 4      | F-07             | Favorites stored offline and synced later. | Sebastián Umaña – @sebastian-umanap |
+| V-07    | Cached Feed                            | Kotlin   | 4      | F-08             | Faster feed thanks to thumbnail caching. | Sebastián Umaña – @sebastian-umanap |
+| V-08    | Checkout Verification Screen           | Kotlin   | 4      | F-09             | Multi-threaded validation for checkout. | Carlos Casadiego – @cdcp2 |
+| V-09    | Seller Analytics Snapshot View         | Kotlin   | 4      | F-10             | Displays analytics stored locally. | Sebastián Umaña – @sebastian-umanap |
+
+----------------------------------------------------------------------
 NOTES:
-- All features follow eventual connectivity as required.
-- Each app includes: at least one multi-threading feature, one local storage feature, and one caching feature.
-- Member placeholders ([Member A], [Member B], etc.) can be replaced by real contributors.
+- All features follow eventual connectivity.
+- Flutter features mapped to: Nicolás Ardila – Tomas Rodriguez – Juan Andrés Eslava.
+- Kotlin features mapped to: Carlos Casadiego – Sebastián Umaña.
 
-
-</details>
 
 ---
 
