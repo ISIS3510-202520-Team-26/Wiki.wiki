@@ -15,3 +15,7 @@
 ## Sprint 3
 
 * [Sprint 3 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Sprint_3)
+
+## Sprint 4
+
+* [Sprint 4 Deliverable](https://github.com/ISIS3510-202520-Team-26/Wiki/wiki/Sprint_4)
