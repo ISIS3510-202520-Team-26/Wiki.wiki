@@ -5,17 +5,11 @@
 
 ## 1. Scope of Sprint 4
 
-- **Goal of this sprint:**  
-  _[Short paragraph: what Sprint 4 focuses on – new features, performance micro-optimizations, concurrency, local storage, caching, and consolidating all strategies.]_
+Sprint 4 focused on strengthening the performance, stability, and offline reliability of the marketplace application across both Kotlin and Flutter implementations. The main goal was to refine the existing features from previous sprints while introducing new ones that take advantage of multi-threading, local storage, caching, and eventual connectivity.
 
-- **Relation to previous sprints:**  
-  - Sprint 2: _[1–2 bullets: main focus]_  
-  - Sprint 3: _[1–2 bullets: main focus]_  
-  - Sprint 4: _[1–2 bullets: what’s new on top of that]_  
+Compared to Sprint 2 and Sprint 3, this sprint concentrated less on building large new flows and more on improving how the app behaves under real usage conditions. This included optimizing screens that were already functional, improving responsiveness through background operations, and ensuring that the app remains usable even with unstable connectivity.
 
-- **Platforms:**  
-  - Flutter: _[brief note]_  
-  - Kotlin: _[brief note]_
+Sprint 4 also introduced new features and views that integrate these improvements, while maintaining consistency across platforms. The work done in this sprint consolidates the core experience of the app and prepares the foundation for final integration, performance evaluation, and scalability testing.
 
 ---
 
