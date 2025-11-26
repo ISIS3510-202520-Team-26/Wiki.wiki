@@ -132,7 +132,7 @@ _Same structure as 3.2; repeat per optimization you want to show clearly._
 <summary><h1> 4. New Features List </h1></summary>
 <be>
 
-----------------------------------------------------------------------
+
 ### 4.1 FEATURES LIST (UPDATED)
 ----------------------------------------------------------------------
 
