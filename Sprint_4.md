@@ -128,6 +128,9 @@ _Same structure as 3.2; repeat per optimization you want to show clearly._
 </details>
 
 ---
+<details>
+<summary><h1> 4. New Features List </h1></summary>
+<be>
 
 ----------------------------------------------------------------------
 ### 4.1 FEATURES LIST (UPDATED)
@@ -170,7 +173,7 @@ NOTES:
 - Flutter features mapped to: Nicolás Ardila – Tomas Rodriguez – Juan Andrés Eslava.
 - Kotlin features mapped to: Carlos Casadiego – Sebastián Umaña.
 
-
+</details>
 ---
 
 <details>
