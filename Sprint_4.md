@@ -461,7 +461,10 @@ Sprint 4 BQs leverage the enhanced analytics infrastructure built throughout pre
 
 ### 7.1 Updated Architecture Diagram
 
-- diagrama 
+ 
+<img width="1000" height="600" alt="arquitectura" src="https://github.com/user-attachments/assets/1990bbfd-55ed-4f8e-812f-2e01604e080a" />
+
+
 
 **Key components visible in Sprint 4 architecture:**
 - Multi-layered caching system (memory + disk)
