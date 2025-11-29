@@ -568,7 +568,7 @@ Comprehensive profiling was conducted using Flutter DevTools and Android Studio 
 
 ### 9.1 Ethics Video
 
-- **Link:** `https://youtu.be/ethics-marketplace-team26`  
+- **Link:** [Youtube Video Link](https://youtu.be/q9vdbGRMNqk)    
 - **Short reflection (2–3 bullets):**  
   - The video emphasizes data privacy principles that directly apply to our marketplace app, particularly regarding the secure storage of user credentials, payment information, and transaction history using encryption and secure storage libraries.
   - Trust and transparency are core to our escrow system and seller verification features, which were designed with ethical considerations to prevent fraud and protect both buyers and sellers in the campus community.
